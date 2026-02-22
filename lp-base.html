@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LP BASE フィジカル塾 | 小学生から始めるプロ仕様の身体づくり</title>
+  <meta name="description" content="LP BASE フィジカル塾 — 小学生向けサッカーフィジカルトレーニングスクール。U-18日本代表フィジカルコーチ監修のプログラムで、未来のために今からフィジカル強化を。">
+
+  <meta property="og:title" content="LP BASE フィジカル塾 | 小学生から始めるプロ仕様の身体づくり">
+  <meta property="og:description" content="U-18日本代表フィジカルコーチ監修。小学生向けサッカーフィジカルトレーニングスクール。">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== LP BASE Color Palette (Logo-based) =====
+       Primary (Teal)   : #0097a7
+       Accent  (Red)    : #c8102e
+       Dark              : #1a1a2e
+       Text Light        : #fff
+       BG Light          : #f5f7fa
+    ================================== */
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #333;
+      line-height: 1.8;
+      background: #fff;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { font-family: "Montserrat", "Noto Sans JP", sans-serif; }
+
+    /* ---------- Utility ---------- */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+    .section-padding { padding: 5rem 0; }
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section-title .en {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      color: #c8102e;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .section-title h2 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: #1a1a2e;
+      line-height: 1.4;
+    }
+
+    /* ---------- Fade-in Animation ---------- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- Header ---------- */
+    .header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .header-inner {
+      max-width: 1100px; margin: 0 auto; padding: 0.5rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .header-logo img {
+      height: 44px;
+      width: auto;
+    }
+    .header-right {
+      display: flex; align-items: center; gap: 1.2rem;
+    }
+    .header-tel {
+      color: #1a1a2e; font-family: "Montserrat", sans-serif;
+      font-weight: 700; font-size: 0.95rem;
+      letter-spacing: 0.03em;
+    }
+    .header-tel span {
+      font-size: 0.7rem; font-weight: 500; margin-right: 0.3rem;
+      font-family: "Noto Sans JP", sans-serif;
+      color: #666;
+    }
+    .header-cta {
+      display: inline-block;
+      background: #c8102e;
+      color: #fff;
+      padding: 0.5rem 1.3rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .header-cta:hover { background: #a80d25; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      padding-top: 60px;
+      background: #1a1a2e;
+    }
+    .hero-slideshow {
+      position: absolute; inset: 0;
+      z-index: 0;
+    }
+    .hero-slide {
+      position: absolute; inset: 0;
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-slide.active {
+      opacity: 1;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,255,255,0.03) 0px,
+          rgba(255,255,255,0.03) 1px,
+          transparent 1px,
+          transparent 4px
+        ),
+        rgba(26, 26, 46, 0.55);
+      z-index: 1;
+    }
+    .hero-indicators {
+      position: absolute;
+      bottom: 4rem; left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex; gap: 0.5rem;
+    }
+    .hero-indicators span {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .hero-indicators span.active {
+      background: #0097a7;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      text-align: center;
+      color: #fff;
+      padding: 2rem 1.5rem;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(200, 16, 46, 0.9);
+      color: #fff;
+      padding: 0.4rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-main {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 0.8rem;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    }
+    .hero-main .highlight {
+      color: #0097a7;
+      text-shadow: 0 0 30px rgba(0,151,167,0.4);
+    }
+    .hero-sub {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 1.5rem;
+    }
+    .hero-desc {
+      font-size: 1rem;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.8);
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+    }
+    .btn-cta {
+      display: inline-block;
+      background: #c8102e;
+      color: #fff;
+      padding: 1rem 3rem;
+      border-radius: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 20px rgba(200, 16, 46, 0.4);
+      transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    }
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 28px rgba(200, 16, 46, 0.5);
+      background: #a80d25;
+    }
+    .btn-cta-teal {
+      background: linear-gradient(135deg, #0097a7, #00838f);
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(0, 151, 167, 0.3);
+    }
+    .btn-cta-teal:hover {
+      background: linear-gradient(135deg, #00838f, #006978);
+      box-shadow: 0 6px 28px rgba(0, 151, 167, 0.4);
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem; left: 50%;
+      transform: translateX(-50%);
+      color: rgba(255,255,255,0.5);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      z-index: 2;
+      animation: scrollBounce 2s infinite;
+    }
+    .hero-scroll::after {
+      content: "";
+      display: block;
+      width: 1px; height: 40px;
+      background: rgba(255,255,255,0.3);
+      margin: 0.5rem auto 0;
+    }
+    @keyframes scrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ---------- Diagonal stripe accent ---------- */
+    .stripe-accent {
+      height: 6px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #c8102e,
+        #c8102e 10px,
+        #0097a7 10px,
+        #0097a7 20px
+      );
+    }
+
+    /* ---------- 3 Points ---------- */
+    .points {
+      background: #f5f7fa;
+    }
+    .points-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    .point-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-top: 4px solid transparent;
+    }
+    .point-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      border-top-color: #0097a7;
+    }
+    .point-number {
+      display: inline-flex;
+      align-items: center; justify-content: center;
+      width: 50px; height: 50px;
+      background: linear-gradient(135deg, #c8102e, #a80d25);
+      color: #fff;
+      border-radius: 50%;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+    }
+    .point-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      line-height: 1.5;
+    }
+
+    /* ---------- Recommend ---------- */
+    .recommend {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #fff;
+    }
+    .recommend .section-title h2 { color: #fff; }
+    .recommend-list {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .recommend-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .recommend-item:last-child { border-bottom: none; }
+    .recommend-check {
+      flex-shrink: 0;
+      width: 28px; height: 28px;
+      background: #0097a7;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin-top: 0.1rem;
+    }
+    .recommend-check::after {
+      content: "\2713";
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .recommend-item p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    /* ---------- Video Section ---------- */
+    .video-section {
+      background: #1a1a2e;
+      color: #fff;
+    }
+    .video-section .section-title .en { color: #0097a7; }
+    .video-section .section-title h2 { color: #fff; }
+    .video-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+      position: relative;
+    }
+    .video-wrapper video {
+      width: 100%;
+      display: block;
+    }
+
+    /* ---------- Program ---------- */
+    .program {
+      background: #f5f7fa;
+    }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .program-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+    .program-card-header {
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background-size: cover;
+      background-position: center;
+      min-height: 160px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .program-card-header::before {
+      content: "";
+      position: absolute; inset: 0;
+      background: rgba(26, 26, 46, 0.65);
+      z-index: 0;
+    }
+    .program-card-header::after {
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #c8102e, #0097a7);
+      z-index: 1;
+    }
+    .program-card-header > * {
+      position: relative;
+      z-index: 1;
+    }
+    .program-card-icon {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .program-card-header h3 {
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+    .program-card-header .en-label {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #0097a7;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 0.3rem;
+    }
+    .program-card-body {
+      padding: 1.5rem;
+    }
+    .program-card-body .skill-desc {
+      font-weight: 700;
+      color: #1a1a2e;
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+    }
+    .program-card-body .skill-detail {
+      font-size: 0.85rem;
+      color: #666;
+      line-height: 1.7;
+    }
+
+    /* ---------- Endorsement ---------- */
+    .endorsement {
+      background: #fff;
+    }
+    .endorsement-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    .endorsement-card {
+      background: #f5f7fa;
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .endorsement-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+    .endorsement-avatar {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+      overflow: hidden;
+      border: 3px solid #0097a7;
+    }
+    .endorsement-avatar img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .endorsement-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 0.3rem;
+    }
+    .endorsement-title {
+      font-size: 0.75rem;
+      color: #999;
+      margin-bottom: 1rem;
+    }
+    .endorsement-quote {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: #555;
+      text-align: left;
+      position: relative;
+      padding-left: 1rem;
+      border-left: 3px solid #0097a7;
+    }
+
+    /* ---------- About (代表紹介) ---------- */
+    .about {
+      background: linear-gradient(135deg, #1a1a2e 0%, #0d1420 100%);
+      color: #fff;
+    }
+    .about .section-title h2 { color: #fff; }
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .about-profile {
+      text-align: center;
+    }
+    .about-avatar {
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      margin: 0 auto 1.2rem;
+      overflow: hidden;
+      border: 3px solid rgba(0,151,167,0.4);
+    }
+    .about-avatar img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .about-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 0.3rem;
+    }
+    .about-role {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+    }
+    .about-text {
+      line-height: 2;
+    }
+    .about-credentials {
+      margin-bottom: 1.5rem;
+    }
+    .about-credentials li {
+      padding: 0.3rem 0;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.8);
+      padding-left: 1.2rem;
+      position: relative;
+    }
+    .about-credentials li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0.85rem;
+      width: 6px; height: 6px;
+      background: #0097a7;
+      border-radius: 50%;
+    }
+    .about-message {
+      font-size: 0.95rem;
+      line-height: 2;
+      color: rgba(255,255,255,0.85);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.5rem;
+    }
+
+    /* ---------- Schedule & Price ---------- */
+    .schedule {
+      background: #f5f7fa;
+    }
+    .schedule-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+    .schedule-block h3,
+    .price-block h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .schedule-note {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+    th, td {
+      padding: 0.9rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    th {
+      background: #1a1a2e;
+      color: #fff;
+      font-weight: 700;
+    }
+    td {
+      border-bottom: 1px solid #eee;
+      color: #444;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+    .btn-schedule {
+      display: inline-block;
+      background: #0097a7;
+      color: #fff;
+      padding: 0.6rem 2rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .btn-schedule:hover {
+      background: #00838f;
+      transform: translateY(-2px);
+    }
+    .price-table th {
+      background: #c8102e;
+    }
+    .price-table td {
+      border-bottom: 1px solid #eee;
+    }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-highlight {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #c8102e;
+    }
+
+    /* ---------- Flow ---------- */
+    .flow {
+      background: #fff;
+    }
+    .flow-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      position: relative;
+    }
+    .flow-steps.flow-steps-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .flow-step {
+      text-align: center;
+      position: relative;
+    }
+    .flow-step-number {
+      display: inline-flex;
+      align-items: center; justify-content: center;
+      width: 56px; height: 56px;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #0097a7;
+      border-radius: 50%;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+    .flow-step h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 0.5rem;
+    }
+    .flow-step p {
+      font-size: 0.82rem;
+      color: #888;
+      line-height: 1.6;
+    }
+    .flow-step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 28px;
+      left: calc(50% + 36px);
+      width: calc(100% - 72px + 1.5rem);
+      height: 2px;
+      background: linear-gradient(90deg, #0097a7, rgba(0,151,167,0.2));
+      z-index: 0;
+    }
+
+    /* ---------- CTA Section ---------- */
+    .cta-section {
+      background: linear-gradient(135deg, #1a1a2e 0%, #0d1420 100%);
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 30% 50%, rgba(0,151,167,0.1) 0%, transparent 60%),
+        radial-gradient(ellipse at 70% 50%, rgba(200,16,46,0.08) 0%, transparent 60%);
+    }
+    .cta-section .container { position: relative; z-index: 1; }
+    .cta-section h2 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      margin-bottom: 0.8rem;
+    }
+    .cta-section .cta-lead {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 2rem;
+    }
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+    .cta-qr {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .cta-qr-label {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 0.8rem;
+    }
+    .cta-qr-img {
+      width: 140px; height: 140px;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+    .cta-info {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .cta-info-item .label {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: #0097a7;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+    .cta-info-item .value {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.6;
+    }
+    .cta-info-item .value a {
+      color: rgba(255,255,255,0.9);
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+      transition: border-color 0.3s;
+    }
+    .cta-info-item .value a:hover {
+      border-color: #0097a7;
+    }
+
+    /* ---------- Footer ---------- */
+    .footer {
+      background: #f5f7fa;
+      color: #888;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-top: 1px solid #e0e0e0;
+    }
+    .footer-logo img {
+      height: 36px;
+      width: auto;
+      margin: 0 auto 0.8rem;
+    }
+    .footer-address {
+      font-size: 0.8rem;
+      margin-bottom: 0.3rem;
+      color: #666;
+    }
+    .footer-copy {
+      font-size: 0.75rem;
+      font-family: "Montserrat", sans-serif;
+      color: #aaa;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 768px) {
+      .header-tel { display: none; }
+      .header-cta { font-size: 0.75rem; padding: 0.45rem 1rem; }
+      .header-logo img { height: 36px; }
+
+      .hero-main { font-size: 1.8rem; }
+      .hero-sub { font-size: 1rem; }
+      .hero-desc { font-size: 0.9rem; }
+
+      .points-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+      .program-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+      .endorsement-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+
+      .about-content { grid-template-columns: 1fr; gap: 2rem; }
+      .about-profile { order: -1; }
+
+      .schedule-wrapper { grid-template-columns: 1fr; gap: 2rem; }
+
+      .flow-steps, .flow-steps.flow-steps-3 { grid-template-columns: 1fr; gap: 1.5rem; }
+      .flow-step:not(:last-child)::after { display: none; }
+
+      .cta-info { grid-template-columns: 1fr; gap: 1.2rem; }
+
+      .section-title h2 { font-size: 1.4rem; }
+      .section-padding { padding: 3.5rem 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#top" class="header-logo">
+        <img src="assets/logo.png" alt="Life Performance">
+      </a>
+      <div class="header-right">
+        <a href="tel:03-6455-9455" class="header-tel"><span>TEL</span> 03-6455-9455</a>
+        <a href="https://lpbase.hacomono.jp/register/" target="_blank" class="header-cta">体験申し込み</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="top">
+    <div class="hero-slideshow">
+      <div class="hero-slide active" style="background-image:url('assets/hero-1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero-2.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('assets/hero-3.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">U-18日本代表フィジカルコーチ監修</div>
+      <h1 class="hero-main">小学生から始める<br><span class="highlight">プロ仕様</span>の身体づくり</h1>
+      <p class="hero-sub">LP BASE フィジカル塾</p>
+      <p class="hero-desc">どれだけ技術があっても、土台となる身体が弱ければ試合で差がつく。<br>未来のために、今からフィジカル強化を。</p>
+      <a href="#contact" class="btn-cta">無料体験に申し込む</a>
+    </div>
+    <div class="hero-indicators">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="hero-scroll">SCROLL</div>
+  </section>
+
+  <!-- ========== Stripe Accent ========== -->
+  <div class="stripe-accent"></div>
+
+  <!-- ========== 3 POINTS ========== -->
+  <section class="points section-padding" id="points">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">3 Points</span>
+        <h2>LP BASE フィジカル塾が選ばれる理由</h2>
+      </div>
+      <div class="points-grid">
+        <div class="point-card fade-in">
+          <div class="point-number">1</div>
+          <h3>スピードアップ、<br>ターンで差をつける</h3>
+        </div>
+        <div class="point-card fade-in">
+          <div class="point-number">2</div>
+          <h3>成長期になるケガの予防や<br>対応方法が習得できる</h3>
+        </div>
+        <div class="point-card fade-in">
+          <div class="point-number">3</div>
+          <h3>試合で差がつく<br>フィジカルスキルが身に付く</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RECOMMEND ========== -->
+  <section class="recommend section-padding" id="recommend">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en" style="color:#0097a7;">Recommend</span>
+        <h2>こんな方におすすめ</h2>
+      </div>
+      <div class="recommend-list fade-in">
+        <div class="recommend-item">
+          <div class="recommend-check"></div>
+          <p>技術はあるのに試合で力を出し切れない</p>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"></div>
+          <p>動き出しや切り返しが遅い</p>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"></div>
+          <p>ケガが多くて練習をしっかりできない</p>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"></div>
+          <p>当たり負けしやすい</p>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"></div>
+          <p>将来もっとパフォーマンスを発揮できる身体を作りたい</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VIDEO SECTION ========== -->
+  <section class="video-section section-padding" id="video">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">About</span>
+        <h2>なぜフィジカルが重要なのか</h2>
+      </div>
+      <div class="video-wrapper fade-in">
+        <video controls preload="metadata" playsinline poster="">
+          <source src="assets/hero-video.mp4" type="video/mp4">
+          お使いのブラウザは動画再生に対応していません。
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Stripe Accent ========== -->
+  <div class="stripe-accent"></div>
+
+  <!-- ========== PROGRAM ========== -->
+  <section class="program section-padding" id="program">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Program</span>
+        <h2>6つのフィジカルスキル</h2>
+      </div>
+      <div class="program-grid">
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/sprint.jpg')">
+            <div class="program-card-icon">⚡</div>
+            <h3>スプリント</h3>
+            <span class="en-label">Sprint</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">爆発的なスプリント能力</p>
+            <p class="skill-detail">スタートの速さ、加速力アップ</p>
+          </div>
+        </div>
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/stepwork.jpg')">
+            <div class="program-card-icon">👣</div>
+            <h3>ステップワーク</h3>
+            <span class="en-label">Step Work</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">多方向への素早いステップ</p>
+            <p class="skill-detail">サイドステップ、クロスステップでのマーク対応</p>
+          </div>
+        </div>
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/direction.jpg')">
+            <div class="program-card-icon">🔄</div>
+            <h3>方向転換</h3>
+            <span class="en-label">Change of Direction</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">360°どの方向にも素早く動ける</p>
+            <p class="skill-detail">切り返しの速さ、ターン動作、1対1での守備対応</p>
+          </div>
+        </div>
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/kick.jpg')">
+            <div class="program-card-icon">🦵</div>
+            <h3>キック</h3>
+            <span class="en-label">Kick</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">強力なキック能力</p>
+            <p class="skill-detail">シュートの威力、ロングキックの飛距離、インパクトの安定性</p>
+          </div>
+        </div>
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/contact.jpg')">
+            <div class="program-card-icon">💪</div>
+            <h3>コンタクト</h3>
+            <span class="en-label">Contact</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">当たり負けない身体作り</p>
+            <p class="skill-detail">守備時のコンタクト、ボールキープ</p>
+          </div>
+        </div>
+
+        <div class="program-card fade-in">
+          <div class="program-card-header" style="background-image:url('assets/jump.jpg')">
+            <div class="program-card-icon">🚀</div>
+            <h3>ジャンプ</h3>
+            <span class="en-label">Jump</span>
+          </div>
+          <div class="program-card-body">
+            <p class="skill-desc">爆発的なジャンプ能力</p>
+            <p class="skill-detail">垂直跳びの高さ、ヘディングの競り合い、反発力アップ</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ENDORSEMENT ========== -->
+  <section class="endorsement section-padding" id="endorsement">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Endorsement</span>
+        <h2>推薦者の声</h2>
+      </div>
+      <div class="endorsement-grid">
+
+        <div class="endorsement-card fade-in">
+          <div class="endorsement-avatar"><img src="assets/endorser-hatanaka.jpg" alt="畠中 槙之輔"></div>
+          <div class="endorsement-name">畠中 槙之輔</div>
+          <div class="endorsement-title">プロサッカー選手</div>
+          <p class="endorsement-quote">サッカーの技術も大事ですが、自分の身体と会話できる能力がとても大切です。そのために今から、身体の使い方、動かし方を学ぶ事で、より高いパフォーマンスを発揮できるように成長していきましょう!</p>
+        </div>
+
+        <div class="endorsement-card fade-in">
+          <div class="endorsement-avatar"><img src="assets/endorser-sakai.jpg" alt="酒井 高徳" style="object-position:right center"></div>
+          <div class="endorsement-name">酒井 高徳</div>
+          <div class="endorsement-title">プロサッカー選手</div>
+          <p class="endorsement-quote">高校生、プロになってから学ぶ運動や身体の使い方を小学生のうちに覚えてライバルに差をつけて下さい。誰もやってない事を今やる事で未来に必ず役立ちます。夢への一歩を今から踏み出そう！</p>
+        </div>
+
+        <div class="endorsement-card fade-in">
+          <div class="endorsement-avatar"><img src="assets/endorser-ienaga.jpg" alt="家長 昭博"></div>
+          <div class="endorsement-name">家長 昭博</div>
+          <div class="endorsement-title">プロサッカー選手</div>
+          <p class="endorsement-quote">色々な運動を行って自分の感覚（経験）を増やしながら記憶に残ることをしていくと将来にもしっかり活きてくると思います。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT (代表紹介) ========== -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en" style="color:#0097a7;">About</span>
+        <h2>代表紹介</h2>
+      </div>
+      <div class="about-content fade-in">
+        <div class="about-profile">
+          <div class="about-avatar"><img src="assets/otsuka.png" alt="大塚 慶輔"></div>
+          <div class="about-name">大塚 慶輔</div>
+          <div class="about-role">株式会社ライフパフォーマンス<br>代表取締役</div>
+        </div>
+        <div class="about-text">
+          <ul class="about-credentials">
+            <li>U-18日本代表フィジカルコーチ</li>
+            <li>前なでしこジャパンフィジカルコーチ</li>
+            <li>JFA A級ジェネラルライセンス</li>
+            <li>AFC フィットネスコーチレベル2</li>
+            <li>JSAP アスレティックトレーナー</li>
+          </ul>
+          <p class="about-message">どれだけ技術があっても、身体の土台ができていなければ、試合で思うように力を発揮できません。小学生のうちから正しい身体の使い方を身につけることが、将来の大きな差になります。LP BASE フィジカル塾で、未来のために今から一緒にフィジカルを鍛えましょう。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SCHEDULE & PRICE ========== -->
+  <section class="schedule section-padding" id="schedule">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Schedule &amp; Price</span>
+        <h2>スケジュール＆料金</h2>
+      </div>
+      <div class="schedule-wrapper fade-in">
+
+        <div class="schedule-block">
+          <h3>週間スケジュール</h3>
+          <p class="schedule-note">週1回曜日時間固定制（振替相談可）</p>
+          <table>
+            <thead>
+              <tr>
+                <th>対象</th>
+                <th>火曜・金曜</th>
+                <th>土曜・日曜</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>低学年</td>
+                <td>16:30〜</td>
+                <td>16:30〜</td>
+              </tr>
+              <tr>
+                <td>高学年</td>
+                <td>17:00〜</td>
+                <td>17:45〜</td>
+              </tr>
+            </tbody>
+          </table>
+          <div style="text-align:center; margin-top:1.2rem;">
+            <a href="https://lpbase.hacomono.jp/register/" target="_blank" class="btn-schedule">予約はこちら</a>
+          </div>
+        </div>
+
+        <div class="price-block">
+          <h3>料金</h3>
+          <p class="schedule-note">少人数制で一人ひとりに向き合います</p>
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>料金</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>定員</td>
+                <td><strong>6名</strong></td>
+              </tr>
+              <tr>
+                <td>月会費</td>
+                <td><span class="price-highlight">22,000円</span><br><small>（税込）</small></td>
+              </tr>
+              <tr>
+                <td>入会金</td>
+                <td><strong>11,000円</strong><br><small>（税込）</small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FLOW ========== -->
+  <section class="flow section-padding" id="flow">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="en">Flow</span>
+        <h2>入会の流れ</h2>
+      </div>
+      <div class="flow-steps flow-steps-3 fade-in">
+
+        <div class="flow-step">
+          <div class="flow-step-number">1</div>
+          <h4>初回体験</h4>
+          <p>実際のレッスンを体験していただきます</p>
+        </div>
+
+        <div class="flow-step">
+          <div class="flow-step-number">2</div>
+          <h4>スクーリング</h4>
+          <p>入会手続き・スケジュール調整</p>
+        </div>
+
+        <div class="flow-step">
+          <div class="flow-step-number">3</div>
+          <h4>受講開始</h4>
+          <p>レッスンスタート！一緒に頑張りましょう</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Stripe Accent ========== -->
+  <div class="stripe-accent"></div>
+
+  <!-- ========== CTA + CONTACT ========== -->
+  <section class="cta-section section-padding" id="contact">
+    <div class="container">
+      <h2 class="fade-in">まずは無料体験から<br>始めてみませんか？</h2>
+      <p class="cta-lead fade-in">お気軽にお問い合わせください</p>
+      <div class="cta-buttons fade-in">
+        <a href="https://lpbase.hacomono.jp/register/" target="_blank" class="btn-cta btn-cta-teal">体験申し込みはこちら</a>
+        <a href="tel:03-6455-9455" class="btn-cta">電話で問い合わせ</a>
+      </div>
+      <div class="cta-qr fade-in">
+        <p class="cta-qr-label">QRコードからもお申し込みいただけます</p>
+        <img src="assets/qr-code.png" alt="体験申し込みQRコード" class="cta-qr-img">
+      </div>
+      <div class="cta-info fade-in">
+        <div class="cta-info-item">
+          <div class="label">TEL</div>
+          <div class="value"><a href="tel:03-6455-9455">03-6455-9455</a></div>
+        </div>
+        <div class="cta-info-item">
+          <div class="label">ADDRESS</div>
+          <div class="value">〒158-0082<br>東京都世田谷区等々力7-27-9<br>CLANNAD-A B-1階</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="assets/logo.png" alt="Life Performance">
+    </div>
+    <p class="footer-address">〒158-0082 東京都世田谷区等々力7-27-9 CLANNAD-A B-1階</p>
+    <p class="footer-address">TEL: 03-6455-9455</p>
+    <p class="footer-copy">&copy; 2024 LP BASE. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== Scroll Animation & Hero Slideshow ========== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Fade-in observer
+      var targets = document.querySelectorAll('.fade-in');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.15 });
+      targets.forEach(function (t) { observer.observe(t); });
+
+      // Hero slideshow
+      var slides = document.querySelectorAll('.hero-slide');
+      var dots = document.querySelectorAll('.hero-indicators span');
+      var current = 0;
+      var total = slides.length;
+
+      function goToSlide(index) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = index;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
+      }
+
+      // Auto advance every 4 seconds
+      setInterval(function () {
+        goToSlide((current + 1) % total);
+      }, 4000);
+
+      // Click indicators
+      dots.forEach(function (dot, i) {
+        dot.addEventListener('click', function () {
+          goToSlide(i);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
