@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRINITY URAWA チラシ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      font-family: 'Noto Sans JP', sans-serif;
+      color: #222;
+      background: #fff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .flyer {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ===== HERO ===== */
+    .flyer-hero {
+      position: relative;
+      height: 88mm;
+      background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .flyer-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('images/training.jpg') center/cover;
+      opacity: 0.25;
+    }
+
+    .hero-inner {
+      position: relative; z-index: 1;
+      padding: 8mm 10mm;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #B87333;
+      color: #fff;
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 2mm 4mm;
+      border-radius: 2px;
+      letter-spacing: 0.15em;
+      margin-bottom: 3mm;
+    }
+
+    .hero-logo {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 28pt;
+      letter-spacing: 0.12em;
+      margin-bottom: 1mm;
+    }
+
+    .hero-logo small {
+      font-size: 11pt;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-top: 0.5mm;
+      opacity: 0.8;
+    }
+
+    .hero-tagline {
+      font-size: 18pt;
+      font-weight: 900;
+      line-height: 1.5;
+      margin-top: 4mm;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-sub {
+      font-size: 7.5pt;
+      font-weight: 300;
+      line-height: 1.8;
+      margin-top: 3mm;
+      opacity: 0.85;
+    }
+
+    .hero-pillars {
+      display: flex;
+      gap: 3mm;
+      margin-top: 4mm;
+    }
+
+    .hero-pillars span {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 1.5mm 4mm;
+      border-radius: 3px;
+      font-size: 7pt;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-images {
+      position: absolute;
+      right: 6mm;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      gap: 2mm;
+      z-index: 1;
+    }
+
+    .hero-images img {
+      width: 32mm;
+      height: 42mm;
+      object-fit: cover;
+      border-radius: 3px;
+      border: 0.5mm solid rgba(255,255,255,0.3);
+    }
+
+    /* ===== CAMPAIGN ===== */
+    .flyer-campaign {
+      background: #B87333;
+      color: #fff;
+      text-align: center;
+      padding: 3mm 5mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4mm;
+    }
+
+    .campaign-label {
+      font-size: 8pt;
+      font-weight: 700;
+      border: 1px solid #fff;
+      padding: 1mm 3mm;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .campaign-text {
+      font-size: 12pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+    }
+
+    .campaign-text .big {
+      font-size: 18pt;
+    }
+
+    /* ===== SOLUTION ===== */
+    .flyer-solution {
+      padding: 5mm 8mm 4mm;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 3mm;
+    }
+
+    .section-head .en {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 7pt;
+      font-weight: 600;
+      color: #B87333;
+      letter-spacing: 0.2em;
+    }
+
+    .section-head h2 {
+      font-size: 11pt;
+      font-weight: 700;
+      margin-top: 0.5mm;
+    }
+
+    .section-head .line {
+      width: 8mm;
+      height: 0.6mm;
+      background: #B87333;
+      margin: 2mm auto 0;
+      border-radius: 1px;
+    }
+
+    .solution-items {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2.5mm;
+      margin-top: 3mm;
+    }
+
+    .solution-item {
+      text-align: center;
+      background: #faf8f5;
+      border-radius: 3px;
+      padding: 3mm 1.5mm 2.5mm;
+    }
+
+    .solution-item .icon {
+      width: 8mm;
+      height: 8mm;
+      margin: 0 auto 1.5mm;
+      background: #B87333;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 10pt;
+    }
+
+    .solution-item p {
+      font-size: 6pt;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    /* ===== PRICING ===== */
+    .flyer-pricing {
+      padding: 4mm 8mm;
+    }
+
+    .initial-fees {
+      display: flex;
+      justify-content: center;
+      gap: 3mm;
+      margin: 3mm 0;
+    }
+
+    .initial-fee {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+      background: #3b4157;
+      color: #fff;
+      padding: 1.5mm 3.5mm;
+      border-radius: 3px;
+      font-size: 6.5pt;
+    }
+
+    .initial-fee .fee-label { font-weight: 500; }
+    .initial-fee .fee-label small { font-size: 5pt; opacity: 0.8; }
+    .initial-fee .fee-amount { font-weight: 700; font-size: 8pt; }
+
+    .price-tables {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+      margin-top: 3mm;
+    }
+
+    .price-block h3 {
+      background: #333;
+      color: #fff;
+      font-size: 7pt;
+      padding: 1.5mm 3mm;
+      border-radius: 2px 2px 0 0;
+      letter-spacing: 0.08em;
+    }
+
+    .price-block table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 6pt;
+    }
+
+    .price-block td {
+      padding: 1.5mm 2mm;
+      border: 0.3mm solid #eee;
+    }
+
+    .price-block .plan { font-weight: 500; background: #faf8f5; }
+    .price-block .amount { font-weight: 700; text-align: right; white-space: nowrap; }
+    .price-block .note { font-size: 5pt; color: #999; text-align: right; }
+
+    /* ===== PHOTOS ===== */
+    .flyer-photos {
+      display: flex;
+      gap: 1.5mm;
+      padding: 3mm 8mm 2mm;
+    }
+
+    .flyer-photos img {
+      flex: 1;
+      height: 24mm;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
+    /* ===== ACCESS + CTA ===== */
+    .flyer-bottom {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4mm;
+      padding: 3mm 8mm 6mm;
+      flex: 1;
+      align-content: end;
+    }
+
+    .access-block h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 7pt;
+      font-weight: 600;
+      color: #B87333;
+      letter-spacing: 0.15em;
+      margin-bottom: 2mm;
+    }
+
+    .access-block dl {
+      font-size: 6.5pt;
+      line-height: 1.7;
+    }
+
+    .access-block dt {
+      font-weight: 700;
+      color: #B87333;
+      float: left;
+      width: 14mm;
+      clear: left;
+    }
+
+    .access-block dd {
+      margin-left: 15mm;
+      margin-bottom: 1mm;
+    }
+
+    .cta-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .cta-block .cta-heading {
+      font-size: 9pt;
+      font-weight: 700;
+      margin-bottom: 2mm;
+      color: #222;
+    }
+
+    .cta-tel {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16pt;
+      font-weight: 800;
+      color: #B87333;
+      letter-spacing: 0.05em;
+      margin-bottom: 1mm;
+    }
+
+    .cta-hours {
+      font-size: 5.5pt;
+      color: #999;
+      margin-bottom: 3mm;
+    }
+
+    .cta-line {
+      display: inline-block;
+      background: #06C755;
+      color: #fff;
+      font-size: 8pt;
+      font-weight: 700;
+      padding: 2.5mm 8mm;
+      border-radius: 3px;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      margin-bottom: 2mm;
+    }
+
+    .cta-note {
+      font-size: 5.5pt;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .cta-qr {
+      margin-top: 2mm;
+      width: 18mm;
+      height: 18mm;
+      border: 0.3mm solid #ddd;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5pt;
+      color: #999;
+      background: #fafafa;
+    }
+
+    /* ===== FOOTER ===== */
+    .flyer-footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 2mm;
+      font-size: 5.5pt;
+      letter-spacing: 0.1em;
+    }
+
+    .flyer-footer span {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+    }
+
+    /* Print */
+    @media print {
+      body { margin: 0; }
+      .flyer { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="flyer">
+
+    <!-- HERO -->
+    <div class="flyer-hero">
+      <div class="hero-inner">
+        <div class="hero-badge">完全予約制トレーニング施設</div>
+        <div class="hero-logo">
+          TRINITY
+          <small>URAWA</small>
+        </div>
+        <div class="hero-tagline">
+          自分史上最高の<br>パフォーマンスを。
+        </div>
+        <div class="hero-sub">
+          身体を整え、心を満たし、習慣を変える。<br>
+          ピラティスもできるトレーニングは TRINITY で。
+        </div>
+        <div class="hero-pillars">
+          <span>ピラティス</span>
+          <span>トレーニング</span>
+          <span>コンディショニング</span>
+        </div>
+      </div>
+      <div class="hero-images">
+        <img src="images/gallery01.jpg" alt="ピラティス">
+        <img src="images/IMG_1147.jpg" alt="トレーニング">
+      </div>
+    </div>
+
+    <!-- CAMPAIGN -->
+    <div class="flyer-campaign">
+      <span class="campaign-label">期間限定</span>
+      <span class="campaign-text">初回体験料 / 入会金 <span class="big">無料！</span></span>
+    </div>
+
+    <!-- SOLUTION -->
+    <div class="flyer-solution">
+      <div class="section-head">
+        <div class="en">SOLUTION</div>
+        <h2>私たちが解決できる課題</h2>
+        <div class="line"></div>
+      </div>
+      <div class="solution-items">
+        <div class="solution-item">
+          <div class="icon">&#x1F9D8;</div>
+          <p>美しい姿勢の<br>形成</p>
+        </div>
+        <div class="solution-item">
+          <div class="icon">&#x2728;</div>
+          <p>美しいボディ<br>ラインの形成</p>
+        </div>
+        <div class="solution-item">
+          <div class="icon">&#x1F4AA;</div>
+          <p>健康維持・<br>体力向上</p>
+        </div>
+        <div class="solution-item">
+          <div class="icon">&#x26A1;</div>
+          <p>ダイエット・<br>減量</p>
+        </div>
+        <div class="solution-item">
+          <div class="icon">&#x1F3C3;</div>
+          <p>スポーツ<br>パフォーマンス<br>の向上</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRICING -->
+    <div class="flyer-pricing">
+      <div class="section-head">
+        <div class="en">PRICING</div>
+        <h2>料金プラン</h2>
+        <div class="line"></div>
+      </div>
+      <div class="initial-fees">
+        <div class="initial-fee">
+          <span class="fee-label">初回体験</span>
+          <span class="fee-amount">&yen;7,700</span>
+        </div>
+        <div class="initial-fee">
+          <span class="fee-label">入会金<small>（体験時に入会で半額）</small></span>
+          <span class="fee-amount">&yen;22,000</span>
+        </div>
+        <div class="initial-fee">
+          <span class="fee-label">事務手数料</span>
+          <span class="fee-amount">&yen;2,200</span>
+        </div>
+      </div>
+      <div class="price-tables">
+        <div class="price-block">
+          <h3>パーソナル</h3>
+          <table>
+            <tr><td class="plan">都度払い</td><td class="amount">&yen;13,500／回</td></tr>
+            <tr><td class="plan">回数券 12回</td><td class="amount">&yen;156,000<br><span class="note">1回 &yen;13,000</span></td></tr>
+            <tr><td class="plan">回数券 24回</td><td class="amount">&yen;300,000<br><span class="note">1回 &yen;12,500</span></td></tr>
+            <tr><td class="plan">月4回（スタンダード）</td><td class="amount">&yen;39,600<br><span class="note">1回 &yen;9,900</span></td></tr>
+            <tr><td class="plan">月8回（プレミアム）</td><td class="amount">&yen;88,000<br><span class="note">食事指導付き</span></td></tr>
+          </table>
+        </div>
+        <div class="price-block">
+          <h3>家族・ペアプラン</h3>
+          <table>
+            <tr><td class="plan">月4回</td><td class="amount">&yen;28,000<br><span class="note">1人あたり</span></td></tr>
+            <tr><td class="plan">回数券 12回</td><td class="amount">&yen;90,000<br><span class="note">1回 &yen;7,500</span></td></tr>
+            <tr><td class="plan">回数券 24回</td><td class="amount">&yen;168,000<br><span class="note">1回 &yen;7,000</span></td></tr>
+          </table>
+          <h3 style="margin-top: 2mm;">オプション</h3>
+          <table>
+            <tr><td class="plan">食事指導</td><td class="amount">&yen;11,000</td></tr>
+            <tr><td class="plan">習慣化サポート</td><td class="amount">&yen;8,800／月</td></tr>
+            <tr><td class="plan">パーソナルコンサルタント</td><td class="amount">&yen;16,500／月</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHOTOS -->
+    <div class="flyer-photos">
+      <img src="images/gallery05.jpg" alt="リフォーマーピラティス">
+      <img src="images/training.jpg" alt="パーソナルトレーニング">
+      <img src="images/IMG_1149.jpg" alt="スタジオ">
+      <img src="images/IMG_1158.jpg" alt="スポーツパフォーマンス">
+    </div>
+
+    <!-- ACCESS + CTA -->
+    <div class="flyer-bottom">
+      <div class="access-block">
+        <h3>ACCESS</h3>
+        <dl>
+          <dt>住所</dt>
+          <dd>〒330-0053<br>埼玉県さいたま市浦和区<br>前地3丁目8-17</dd>
+          <dt>電話</dt>
+          <dd>050-7108-4540</dd>
+          <dt>営業</dt>
+          <dd>平日・土曜 9:00〜21:00</dd>
+          <dt>定休日</dt>
+          <dd>日曜日</dd>
+          <dt>最寄り</dt>
+          <dd>JR浦和駅より徒歩10分</dd>
+        </dl>
+      </div>
+      <div class="cta-block">
+        <div class="cta-heading">まずは無料体験から</div>
+        <div class="cta-tel">050-7108-4540</div>
+        <div class="cta-hours">平日・土曜 9:00〜21:00</div>
+        <div class="cta-line">LINE で予約する</div>
+        <div class="cta-note">
+          公式LINEに「初回体験」と<br>送信するだけで予約完了
+        </div>
+        <div class="cta-qr">
+          LINE QRコード<br>をここに配置
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="flyer-footer">
+      <span>TRINITY URAWA</span> &nbsp;|&nbsp; 埼玉県さいたま市浦和区前地3丁目8-17
+    </div>
+
+  </div>
+</body>
+</html>

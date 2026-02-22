@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お腹周りのダイエット | TRINITY URAWA</title>
+  <meta name="description" content="ピラティスと筋力トレーニングを組み合わせ、効率的にお腹周りを引き締める指導プランをご紹介します。">
+
+  <meta property="og:title" content="お腹周りのダイエット | TRINITY URAWA">
+  <meta property="og:description" content="ピラティスと筋力トレーニングを組み合わせ、効率的にお腹周りを引き締める指導プランをご紹介します。">
+  <meta property="og:image" content="https://trinity-gym.com/images/gallery07.jpg">
+  <meta property="og:url" content="https://trinity-gym.com/case-diet.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TRINITY URAWA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Base ===== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #333; line-height: 1.8; background: #fff;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { font-family: "Montserrat", "Noto Sans JP", sans-serif; }
+
+    /* ===== Header ===== */
+    .header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: #fff; border-bottom: none;
+    }
+    .header-top {
+      max-width: 1200px; margin: 0 auto; padding: 0.8rem 2rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .logo { display: flex; align-items: center; flex-shrink: 0; }
+    .logo img { height: 44px; width: auto; }
+    .header-cta { display: flex; align-items: center; gap: 0.8rem; }
+    .header-tag { font-size: 0.75rem; color: #888; letter-spacing: 0.05em; white-space: nowrap; }
+
+    .btn-login {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.6rem 1.2rem; font-size: 0.78rem; font-weight: 600;
+      background: #fff; color: #555; border: 1.5px solid #ccc; border-radius: 6px;
+      transition: all 0.3s; letter-spacing: 0.03em; white-space: nowrap;
+    }
+    .btn-login:hover { border-color: #B87333; color: #B87333; }
+
+    .btn-cta {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.6rem 1.5rem; font-size: 0.8rem; font-weight: 700;
+      background: #B87333; color: #fff; border-radius: 6px;
+      transition: background 0.3s; letter-spacing: 0.05em; white-space: nowrap;
+    }
+    .btn-cta:hover { background: #A86528; }
+
+    .header-nav { border-top: 1px solid #f0f0f0; background: #fff; }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 2rem;
+      display: flex; align-items: center; height: 44px;
+    }
+    .nav-list { display: flex; gap: 0; }
+    .nav-item { position: relative; }
+    .nav-item > a {
+      display: flex; align-items: center; gap: 0.3rem;
+      padding: 0 1.2rem; height: 44px;
+      font-size: 0.82rem; font-weight: 500; color: #444;
+      transition: color 0.2s, background 0.2s; letter-spacing: 0.02em;
+    }
+    .nav-item > a:hover { color: #B87333; background: #faf8f5; }
+    .nav-arrow { font-size: 0.6rem; color: #aaa; transition: transform 0.2s; }
+    .nav-item:hover .nav-arrow { transform: rotate(180deg); }
+    .nav-dropdown {
+      display: none; position: absolute; top: 44px; left: 0;
+      background: #fff; border: 1px solid #eee; border-top: 2px solid #B87333;
+      min-width: 200px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); z-index: 100;
+    }
+    .nav-item:hover .nav-dropdown { display: block; }
+    .nav-dropdown a {
+      display: block; padding: 0.7rem 1.2rem; font-size: 0.8rem; color: #555;
+      transition: background 0.2s, color 0.2s; border-bottom: 1px solid #f5f5f5;
+    }
+    .nav-dropdown a:last-child { border-bottom: none; }
+    .nav-dropdown a:hover { background: #faf8f5; color: #B87333; }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; background: none; border: none; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #333; transition: 0.3s; }
+
+    /* ===== Mobile Nav ===== */
+    .mobile-nav {
+      display: none;
+      position: fixed; top: 60px; left: 0; width: 100%;
+      background: #fff; border-bottom: 1px solid #eee; z-index: 999;
+      padding: 1rem 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .mobile-nav.active { display: block; }
+    .mobile-nav a {
+      display: block; padding: 0.8rem 0; font-size: 0.95rem; color: #444;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    /* ===== Case Hero ===== */
+    .case-hero {
+      position: relative;
+      height: 50vh; min-height: 340px;
+      margin-top: 114px;
+      display: flex; align-items: center; justify-content: center;
+      background: url('images/case-diet-hero.jpg') center center / cover no-repeat;
+      overflow: hidden;
+    }
+    .case-hero::before {
+      content: ""; position: absolute; inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .case-hero-content {
+      position: relative; z-index: 1; text-align: center; padding: 0 2rem;
+    }
+    .case-hero-label {
+      display: inline-block; padding: 0.3rem 1rem; margin-bottom: 1rem;
+      font-size: 0.75rem; font-weight: 700; color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.6); border-radius: 6px;
+      letter-spacing: 0.1em;
+    }
+    .case-hero-content h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      font-weight: 800; color: #fff; line-height: 1.4; letter-spacing: 0.05em;
+    }
+
+    /* ===== Sections ===== */
+    .section { padding: 5rem 2rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 3rem; }
+    .section-title h2 {
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.85rem; font-weight: 600; color: #B87333;
+      letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.5rem;
+    }
+    .section-title h3 {
+      font-size: 1.6rem; font-weight: 700; color: #222; letter-spacing: 0.05em;
+    }
+    .section-title p { color: #888; font-size: 0.85rem; margin-top: 0.5rem; }
+    .accent-line {
+      width: 48px; height: 3px; margin: 1rem auto 0;
+      background: linear-gradient(to right, #B87333, #B87333, #c8c0b0);
+    }
+
+    /* ===== Concern Section ===== */
+    .concern { background: #fafafa; }
+    .concern-body {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;
+    }
+    .concern-text p {
+      font-size: 0.92rem; color: #555; line-height: 2; margin-bottom: 1.5rem;
+    }
+    .concern-table {
+      background: #fff; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      border: 1px solid rgba(184,115,51,0.10);
+    }
+    .concern-table-header {
+      background: #333; color: #fff; padding: 0.8rem 1.2rem;
+      font-size: 0.85rem; font-weight: 700; letter-spacing: 0.05em;
+    }
+    .concern-table dl {
+      display: grid; grid-template-columns: 7.5rem 1fr;
+    }
+    .concern-table dt, .concern-table dd {
+      padding: 0.8rem 1.2rem; font-size: 0.88rem;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .concern-table dt {
+      font-weight: 700; color: #B87333; background: #faf8f5;
+    }
+    .concern-table dd { color: #555; }
+    .concern-table dt:last-of-type, .concern-table dd:last-of-type { border-bottom: none; }
+
+    /* ===== Plan Section ===== */
+    .plan { background: #fff; }
+
+    /* Tabs */
+    .plan-tabs {
+      display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+    .plan-tab {
+      padding: 0.6rem 1.5rem; font-size: 0.85rem; font-weight: 700;
+      border: 2px solid #ddd; border-radius: 999px;
+      background: #fff; color: #888; cursor: pointer;
+      transition: all 0.3s; font-family: inherit; letter-spacing: 0.03em;
+    }
+    .plan-tab.active-training { border-color: #B87333; color: #B87333; background: rgba(184,115,51,0.06); }
+    .plan-tab.active-nutrition { border-color: #B87333; color: #B87333; background: rgba(184,115,51,0.06); }
+    .plan-tab.active-lifestyle { border-color: #a09880; color: #a09880; background: rgba(160,152,128,0.06); }
+
+    /* Tab panels */
+    .plan-panel { display: none; }
+    .plan-panel.active { display: block; }
+
+    .plan-cards {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;
+    }
+    .plan-cards.single { grid-template-columns: 1fr; max-width: 600px; margin: 0 auto; }
+
+    .plan-card {
+      background: #fff; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      border: 1px solid rgba(184,115,51,0.10);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .plan-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.08); }
+    .plan-card-header {
+      padding: 1rem 1.5rem;
+      font-size: 0.95rem; font-weight: 700; color: #fff;
+      letter-spacing: 0.03em;
+    }
+    .plan-card-header.training { background: #B87333; }
+    .plan-card-header.nutrition { background: #B87333; }
+    .plan-card-header.lifestyle { background: #a09880; }
+    .plan-card-body {
+      padding: 1.5rem;
+    }
+    .plan-card-body h4 {
+      font-size: 1rem; font-weight: 700; color: #222; margin-bottom: 0.8rem;
+      line-height: 1.5;
+    }
+    .plan-card-body p {
+      font-size: 0.88rem; color: #555; line-height: 1.9;
+    }
+    .plan-card-body ul {
+      margin-top: 0.8rem;
+    }
+    .plan-card-body ul li {
+      font-size: 0.85rem; color: #555; padding: 0.25rem 0 0.25rem 1.4rem;
+      position: relative; line-height: 1.8;
+    }
+    .plan-card-body ul li::before {
+      content: ""; position: absolute; left: 0; top: 0.65rem;
+      width: 8px; height: 8px; border-radius: 50%;
+    }
+    .training-bullet li::before { background: #B87333; }
+    .nutrition-bullet li::before { background: #B87333; }
+    .lifestyle-bullet li::before { background: #a09880; }
+
+    /* ===== Related Cases ===== */
+    .related { background: #fafafa; }
+    .related-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;
+      max-width: 800px; margin: 0 auto;
+    }
+    .related-card {
+      position: relative; border-radius: 12px; overflow: hidden;
+      aspect-ratio: 16/9;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.1); }
+    .related-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+    .related-card:hover img { transform: scale(1.05); }
+    .related-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 1.5rem;
+    }
+    .related-overlay .case-label {
+      display: inline-block; padding: 0.2rem 0.7rem; margin-bottom: 0.5rem;
+      font-size: 0.65rem; font-weight: 700; color: #fff; letter-spacing: 0.08em;
+      border: 1px solid rgba(255,255,255,0.6); border-radius: 6px;
+      align-self: flex-start;
+    }
+    .related-overlay h3 { font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.5; }
+
+    /* ===== CTA Section ===== */
+    .cta-section { background: #fff; }
+    .cta-inner {
+      text-align: center; max-width: 640px; margin: 0 auto;
+    }
+    .cta-inner p {
+      font-size: 0.92rem; color: #555; margin-bottom: 2rem; line-height: 2;
+    }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 1rem 2rem; font-size: 0.9rem; font-weight: 700;
+      background: #B87333; color: #fff; border-radius: 10px;
+      transition: background 0.3s; letter-spacing: 0.05em;
+      box-shadow: 0 10px 28px rgba(184,115,51,0.25);
+    }
+    .btn-primary:hover { background: #A86528; }
+
+    /* ===== Footer ===== */
+    .footer { background: #222; color: #999; padding: 3.5rem 2rem 2rem; }
+    .footer-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start;
+    }
+    .footer-brand .footer-logo {
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.3rem; font-weight: 800; color: #fff; letter-spacing: 0.1em; margin-bottom: 0.8rem;
+    }
+    .footer-brand .footer-logo span { color: #B87333; }
+    .footer-brand p { font-size: 0.78rem; line-height: 1.8; }
+    .footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .footer-links h4 { font-size: 0.8rem; color: #ccc; margin-bottom: 0.8rem; letter-spacing: 0.05em; }
+    .footer-links a {
+      display: block; font-size: 0.78rem; color: #888; padding: 0.2rem 0;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: #B87333; }
+    .footer-bottom {
+      max-width: 1100px; margin: 2rem auto 0; padding-top: 1.5rem;
+      border-top: 1px solid #333; text-align: center;
+    }
+    .footer-bottom p { font-size: 0.72rem; color: #666; letter-spacing: 0.05em; }
+
+    /* ===== Scroll Fade In ===== */
+    .fade-in {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .header-nav { display: none; }
+      .hamburger { display: flex; }
+      .header-top { padding: 0.6rem 1rem; }
+      .logo img { height: 36px; }
+      .header-tag { display: none; }
+      .btn-login { display: none; }
+      .btn-cta { padding: 0.55rem 0.9rem; font-size: 0.75rem; border-radius: 999px; }
+
+      .case-hero { margin-top: 60px; height: 40vh; min-height: 260px; }
+      .case-hero-content h1 { font-size: 1.4rem; }
+
+      .section { padding: 4.5rem 1.25rem; }
+      .concern-body { grid-template-columns: 1fr; gap: 2rem; }
+      .concern-text p br { display: none; }
+      .plan-cards { grid-template-columns: 1fr; }
+      .related-grid { grid-template-columns: 1fr; }
+
+      .footer-inner { grid-template-columns: 1fr; }
+      .footer-links { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-top">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="TRINITY URAWA"></a>
+      <div class="header-cta">
+        <span class="header-tag">完全予約制のトレーニング施設</span>
+        <a href="https://vita-health.hacomono.jp" target="_blank" rel="noopener noreferrer" class="btn-login">既存会員さま</a>
+        <a href="https://vita-health.hacomono.jp/register/?h_studio_code=S0001" target="_blank" rel="noopener noreferrer" class="btn-cta">無料体験お申し込み</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="header-nav">
+      <div class="nav-inner">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">トップ</a></li>
+          <li class="nav-item">
+            <a href="about.html">TRINITYについて <span class="nav-arrow">&#9662;</span></a>
+            <div class="nav-dropdown">
+              <a href="about.html">コンセプト</a>
+              <a href="features.html">選ばれる理由</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="index.html#solution">解決できる課題</a></li>
+          <li class="nav-item">
+            <a href="index.html#cases">ご指導例 <span class="nav-arrow">&#9662;</span></a>
+            <div class="nav-dropdown">
+              <a href="case-diet.html">お腹周りのダイエット</a>
+              <a href="case-posture.html">肩こり・腰痛の改善</a>
+              <a href="case-speed.html">初速を早くしたい</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="index.html#pricing">料金</a></li>
+          <li class="nav-item">
+            <a href="index.html#gallery">施設 <span class="nav-arrow">&#9662;</span></a>
+            <div class="nav-dropdown">
+              <a href="index.html#gallery">トレーニング風景</a>
+              <a href="index.html#access">アクセス</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="trial.html">体験の流れ</a></li>
+          <li class="nav-item"><a href="index.html#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">トップ</a>
+    <a href="about.html">コンセプト</a>
+    <a href="features.html">選ばれる理由</a>
+    <a href="index.html#solution">解決できる課題</a>
+    <a href="index.html#cases">ご指導例</a>
+    <a href="index.html#pricing">料金</a>
+    <a href="index.html#gallery">施設</a>
+    <a href="index.html#access">アクセス</a>
+    <a href="trial.html">体験の流れ</a>
+    <a href="index.html#contact">お問い合わせ</a>
+    <a href="https://vita-health.hacomono.jp" target="_blank" rel="noopener noreferrer" style="color:#B87333;font-weight:700;">既存会員さま ログイン</a>
+  </div>
+
+  <!-- Case Hero -->
+  <section class="case-hero">
+    <div class="case-hero-content">
+      <span class="case-hero-label">CASE 01</span>
+      <h1>お腹周りのダイエット</h1>
+    </div>
+  </section>
+
+  <!-- Concern -->
+  <section class="section concern fade-in">
+    <div class="section-inner">
+      <div class="section-title">
+        <h2>CONCERN</h2>
+        <h3>お悩みについて</h3>
+        <div class="accent-line"></div>
+      </div>
+      <div class="concern-body">
+        <div class="concern-text">
+          <p>「昔は履けていたスカートが入らなくなった」「お腹周りだけ落ちない」——<br>そんなお悩みを抱えて来られたお客様です。</p>
+          <p>無理な食事制限ではなく、ピラティスで姿勢を整えながら筋力トレーニングを組み合わせることで、<br>健康的に理想のスタイルを目指すプランをご提案しました。</p>
+        </div>
+        <div class="concern-table">
+          <div class="concern-table-header">お客様情報</div>
+          <dl>
+            <dt>年齢・性別</dt>
+            <dd>30代女性</dd>
+            <dt>希望の期間</dt>
+            <dd>半年くらい</dd>
+            <dt>目標</dt>
+            <dd>5年前の理想のスタイルに戻りたい</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section class="section plan fade-in">
+    <div class="section-inner">
+      <div class="section-title">
+        <h2>PLAN</h2>
+        <h3>ご指導プラン</h3>
+        <p>トレーニング・栄養・生活習慣の3つの軸でアプローチします</p>
+        <div class="accent-line"></div>
+      </div>
+
+      <div class="plan-tabs">
+        <button class="plan-tab active-training" data-tab="training" data-active-class="active-training">トレーニング</button>
+        <button class="plan-tab" data-tab="nutrition" data-active-class="active-nutrition">栄養</button>
+        <button class="plan-tab" data-tab="lifestyle" data-active-class="active-lifestyle">生活習慣</button>
+      </div>
+
+      <!-- Training Panel -->
+      <div class="plan-panel active" id="panel-training">
+        <div class="plan-cards">
+          <div class="plan-card">
+            <div class="plan-card-header training">トレーニング ①</div>
+            <div class="plan-card-body">
+              <h4>ピラティスで姿勢・アライメントを整える</h4>
+              <p>まずはリフォーマーピラティスで骨盤の位置や背骨のアライメントを整えます。姿勢が崩れたままトレーニングを行うと、狙った筋肉に正しく負荷がかかりません。</p>
+              <ul class="training-bullet">
+                <li>リフォーマーを使った骨盤・背骨のアライメント調整</li>
+                <li>インナーマッスル（腹横筋・骨盤底筋）の活性化</li>
+                <li>正しい呼吸パターンの習得</li>
+              </ul>
+            </div>
+          </div>
+          <div class="plan-card">
+            <div class="plan-card-header training">トレーニング ②</div>
+            <div class="plan-card-body">
+              <h4>ウェイト＋マシンで全身を鍛える</h4>
+              <p>ピラティスで整えた姿勢をベースに、ウェイトトレーニングとマシンを使って全身をバランスよく鍛えます。筋肉量を増やし、基礎代謝を上げることで効率的な脂肪燃焼を目指します。</p>
+              <ul class="training-bullet">
+                <li>プランク・デッドバグなど体幹トレーニングで引き締め</li>
+                <li>ベンチプレス・ダンベルフライで上半身を強化</li>
+                <li>スクワット・デッドリフトで下半身と基礎代謝を向上</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nutrition Panel -->
+      <div class="plan-panel" id="panel-nutrition">
+        <div class="plan-cards">
+          <div class="plan-card">
+            <div class="plan-card-header nutrition">栄養 ①</div>
+            <div class="plan-card-body">
+              <h4>まずは「しっかり食べる」ことから始める</h4>
+              <p>無理な食事制限はリバウンドの原因です。まずは1日3食をしっかり摂り、必要な栄養素を確保することから始めます。</p>
+              <ul class="nutrition-bullet">
+                <li>タンパク質を毎食取り入れる（肉・魚・大豆製品）</li>
+                <li>主食を極端に減らさず、適量の炭水化物を確保</li>
+                <li>野菜・海藻でビタミン・ミネラルを補給</li>
+              </ul>
+            </div>
+          </div>
+          <div class="plan-card">
+            <div class="plan-card-header nutrition">栄養 ②</div>
+            <div class="plan-card-body">
+              <h4>間食をコントロールする</h4>
+              <p>完全に間食をやめるのではなく、内容と量をコントロールします。ストレスなく続けられる食習慣を身につけましょう。</p>
+              <ul class="nutrition-bullet">
+                <li>ナッツ・ヨーグルトなど良質な間食に置き換え</li>
+                <li>食べる時間帯を意識する（15時前後がベスト）</li>
+                <li>飲み物のカロリーも見直す</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lifestyle Panel -->
+      <div class="plan-panel" id="panel-lifestyle">
+        <div class="plan-cards single">
+          <div class="plan-card">
+            <div class="plan-card-header lifestyle">生活習慣</div>
+            <div class="plan-card-body">
+              <h4>自律神経を整え、脂肪燃焼を促進する</h4>
+              <p>質の高い睡眠とストレス管理が、脂肪燃焼のカギです。自律神経を整えることで、身体が本来持つ代謝機能を最大限に引き出します。</p>
+              <ul class="lifestyle-bullet">
+                <li>就寝前のスマホ使用を控え、睡眠の質を向上</li>
+                <li>朝の散歩や日光浴で体内時計をリセット</li>
+                <li>入浴でリラックスし、副交感神経を優位に</li>
+                <li>ストレッチやセルフマッサージを日常に取り入れる</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Cases -->
+  <section class="section related fade-in">
+    <div class="section-inner">
+      <div class="section-title">
+        <h2>RELATED CASES</h2>
+        <h3>似たお悩みの指導例</h3>
+        <div class="accent-line"></div>
+      </div>
+      <div class="related-grid">
+        <a href="case-posture.html" class="related-card">
+          <img src="images/gallery05.jpg" alt="肩こり・腰痛の改善">
+          <div class="related-overlay">
+            <span class="case-label">CASE 02</span>
+            <h3>肩こり・腰痛の改善</h3>
+          </div>
+        </a>
+        <a href="case-speed.html" class="related-card">
+          <img src="images/IMG_1158.jpg" alt="初速を早くしたい">
+          <div class="related-overlay">
+            <span class="case-label">CASE 03</span>
+            <h3>初速を早くしたい</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section fade-in">
+    <div class="section-inner">
+      <div class="section-title">
+        <h2>TRIAL</h2>
+        <h3>無料体験のご案内</h3>
+        <div class="accent-line"></div>
+      </div>
+      <div class="cta-inner">
+        <p>あなたの目標に合わせたオーダーメイドのプランをご提案します。<br>まずはお気軽に無料体験にお申し込みください。</p>
+        <a href="https://vita-health.hacomono.jp/register/?h_studio_code=S0001" target="_blank" rel="noopener noreferrer" class="btn-primary">無料体験に申し込む</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">TRINITY <span>URAWA</span></div>
+        <p>〒330-0053<br>埼玉県さいたま市浦和区前地3丁目8-17<br>TEL: 050-7108-4540<br>info@vita-health.jp</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>MENU</h4>
+          <a href="about.html">コンセプト</a>
+          <a href="features.html">選ばれる理由</a>
+          <a href="index.html#cases">ご指導例</a>
+        </div>
+        <div>
+          <h4>SERVICE</h4>
+          <a href="index.html#pricing">料金プラン</a>
+          <a href="index.html#gallery">トレーニング風景</a>
+          <a href="index.html#access">アクセス</a>
+        </div>
+        <div>
+          <h4>SUPPORT</h4>
+          <a href="index.html#contact">お問い合わせ</a>
+          <a href="https://lin.ee/njVBMdp" target="_blank" rel="noopener noreferrer">公式LINE</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 TRINITY URAWA. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => mobileNav.classList.toggle('active'));
+    mobileNav.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => mobileNav.classList.remove('active'))
+    );
+
+    // Plan tabs
+    const tabs = document.querySelectorAll('.plan-tab');
+    const panels = document.querySelectorAll('.plan-panel');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        const activeClass = tab.dataset.activeClass;
+
+        // Reset all tabs
+        tabs.forEach(t => {
+          t.className = 'plan-tab';
+        });
+
+        // Activate clicked tab
+        tab.classList.add(activeClass);
+
+        // Show target panel
+        panels.forEach(p => p.classList.remove('active'));
+        document.getElementById('panel-' + target).classList.add('active');
+      });
+    });
+
+    // Scroll fade in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
