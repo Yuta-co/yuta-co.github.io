@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="c04"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#c04)">
+    <rect width="200" height="200" fill="#EDE1DB"/>
+    <!-- Shoulders / navy top -->
+    <path d="M20 210 Q20 158 65 150 Q100 145 135 150 Q180 158 180 210 Z" fill="#1A2740"/>
+    <path d="M75 150 Q75 145 100 145 Q125 145 125 150 L125 158 Q100 152 75 158 Z" fill="#F0CBAB"/>
+    <!-- Neck -->
+    <path d="M87 135 Q87 150 100 150 Q113 150 113 135 Z" fill="#EABE9C"/>
+    <!-- Face (slightly more mature tone) -->
+    <ellipse cx="100" cy="100" rx="33" ry="40" fill="#F0CBAB"/>
+    <!-- Short elegant hair -->
+    <path d="M63 92 Q60 55 100 50 Q140 55 137 92 L138 108 Q136 92 130 90 L130 82 Q100 78 70 82 L70 90 Q64 92 62 108 Z" fill="#6B5544"/>
+    <!-- Side sweep hair -->
+    <path d="M63 92 Q56 100 60 118 Q65 108 68 100 Z" fill="#6B5544"/>
+    <path d="M137 92 Q144 100 140 118 Q135 108 132 100 Z" fill="#6B5544"/>
+    <!-- Bangs (side parted) -->
+    <path d="M64 82 Q78 60 100 66 Q118 62 138 82 L134 92 Q118 76 100 82 Q82 78 66 92 Z" fill="#6B5544"/>
+    <!-- Subtle gray streak -->
+    <path d="M75 76 Q80 68 88 68" stroke="#B8A798" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Eyebrows -->
+    <path d="M80 96 Q87 93 94 96" stroke="#4A3A2A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M106 96 Q113 93 120 96" stroke="#4A3A2A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <!-- Eyes -->
+    <ellipse cx="87" cy="105" rx="2" ry="3.2" fill="#3A2A1A"/>
+    <ellipse cx="113" cy="105" rx="2" ry="3.2" fill="#3A2A1A"/>
+    <circle cx="87.5" cy="104" r="0.8" fill="#fff"/>
+    <circle cx="113.5" cy="104" r="0.8" fill="#fff"/>
+    <!-- Cheeks (subtle) -->
+    <ellipse cx="80" cy="118" rx="6" ry="3.5" fill="#E8998A" opacity="0.4"/>
+    <ellipse cx="120" cy="118" rx="6" ry="3.5" fill="#E8998A" opacity="0.4"/>
+    <!-- Nose hint -->
+    <path d="M100 112 Q99 118 101 122" stroke="#C89075" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+    <!-- Mouth (soft smile) -->
+    <path d="M92 128 Q100 132 108 128" stroke="#A04A42" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <!-- Earring pearl -->
+    <circle cx="63" cy="115" r="2.5" fill="#F5F0EB" stroke="#D9C4BB" stroke-width="0.8"/>
+    <circle cx="137" cy="115" r="2.5" fill="#F5F0EB" stroke="#D9C4BB" stroke-width="0.8"/>
+  </g>
+</svg>
