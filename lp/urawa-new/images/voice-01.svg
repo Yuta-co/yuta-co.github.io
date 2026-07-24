@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="c01"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#c01)">
+    <rect width="200" height="200" fill="#EDE1DB"/>
+    <!-- Shoulders / sport top -->
+    <path d="M20 210 Q20 158 65 150 Q100 145 135 150 Q180 158 180 210 Z" fill="#1A2740"/>
+    <path d="M75 150 Q75 145 100 145 Q125 145 125 150 L125 158 Q100 152 75 158 Z" fill="#F2D0B0"/>
+    <!-- Neck -->
+    <path d="M87 135 Q87 150 100 150 Q113 150 113 135 Z" fill="#EFC5A3"/>
+    <!-- Face -->
+    <ellipse cx="100" cy="100" rx="34" ry="41" fill="#F5D2B5"/>
+    <!-- Hair back -->
+    <path d="M60 95 Q58 52 100 48 Q142 52 140 95 L140 118 Q135 95 100 95 Q65 95 60 118 Z" fill="#4A2E1F"/>
+    <!-- Ponytail -->
+    <path d="M140 78 Q168 90 172 128 Q170 145 155 140 Q150 120 138 95 Z" fill="#4A2E1F"/>
+    <ellipse cx="141" cy="79" rx="7" ry="5" fill="#8B2635"/>
+    <!-- Bangs -->
+    <path d="M65 82 Q78 66 100 70 Q122 66 135 82 L133 92 Q120 82 100 84 Q80 82 67 92 Z" fill="#4A2E1F"/>
+    <!-- Eyebrows -->
+    <path d="M80 96 Q87 93 94 96" stroke="#3A2519" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M106 96 Q113 93 120 96" stroke="#3A2519" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <!-- Eyes -->
+    <ellipse cx="87" cy="105" rx="2.2" ry="3.6" fill="#2A1A10"/>
+    <ellipse cx="113" cy="105" rx="2.2" ry="3.6" fill="#2A1A10"/>
+    <circle cx="87.5" cy="104" r="0.9" fill="#fff"/>
+    <circle cx="113.5" cy="104" r="0.9" fill="#fff"/>
+    <!-- Cheeks -->
+    <ellipse cx="78" cy="118" rx="7" ry="4" fill="#F0A28E" opacity="0.55"/>
+    <ellipse cx="122" cy="118" rx="7" ry="4" fill="#F0A28E" opacity="0.55"/>
+    <!-- Nose hint -->
+    <path d="M100 112 Q99 118 101 122" stroke="#D9A085" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+    <!-- Mouth -->
+    <path d="M92 128 Q100 133 108 128" stroke="#B8534A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
