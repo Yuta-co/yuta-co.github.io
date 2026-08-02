@@ -296,9 +296,16 @@ section{padding:70px 0}
   line-height:1.4;
   margin-bottom:14px;
   letter-spacing:.02em;
+  text-wrap:pretty;
+  line-break:strict;
+  word-break:normal;
+  overflow-wrap:break-word;
 }
 .section-title .em{
   background:linear-gradient(transparent 60%,rgba(217,196,187,.6) 60%);
+  display:inline;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
 }
 .section-desc{
   text-align:center;
@@ -306,6 +313,8 @@ section{padding:70px 0}
   font-size:14px;
   max-width:600px;
   margin:0 auto 40px;
+  text-wrap:pretty;
+  line-break:strict;
 }
 @media(min-width:768px){
   .section-title{font-size:34px}
@@ -348,6 +357,7 @@ section{padding:70px 0}
   color:var(--navy);line-height:1.55;
   letter-spacing:.02em;
   margin-bottom:20px;
+  text-wrap:pretty;line-break:strict;
 }
 .sub-fv-title .em{
   background:linear-gradient(transparent 62%,rgba(199,144,127,.35) 62%);
@@ -522,7 +532,7 @@ section{padding:70px 0}
 }
 .future .container{position:relative;z-index:1}
 .future .section-label{color:var(--beige)}
-.future .section-title{color:#fff;font-size:28px}
+.future .section-title{color:#fff;font-size:28px;text-wrap:pretty;line-break:strict}
 .future-badge{
   display:block;
   width:fit-content;
@@ -1210,6 +1220,7 @@ section{padding:70px 0}
   font-size:28px;font-weight:900;
   margin-bottom:24px;line-height:1.4;
   letter-spacing:.02em;
+  text-wrap:pretty;line-break:strict;
 }
 .final-cta-title .em{color:var(--beige)}
 .final-cta-offer{
@@ -1285,6 +1296,11 @@ section{padding:70px 0}
 /* -------- Utils -------- */
 .center{text-align:center}
 .mt-4{margin-top:32px}
+.pc-br{display:none}
+@media(min-width:768px){
+  .sp-br{display:none}
+  .pc-br{display:initial}
+}
 </style>
 </head>
 <body>
@@ -1486,8 +1502,8 @@ section{padding:70px 0}
     <span class="section-label">YOUR FUTURE</span>
     <span class="future-badge">3 ヶ月を目安に</span>
     <h2 class="section-title">
-      "整う" の、<br>
-      その先の <span class="future-em">"魅せる" を、目指す。</span>
+      "整う" の、その先の<br>
+      <span class="future-em">"魅せる" を、目指す。</span>
     </h2>
     <p class="section-desc" style="color:rgba(255,255,255,.75)">
       ピラティスで整え、ウェイトで締める掛け合わせ。<br>
@@ -1716,7 +1732,7 @@ section{padding:70px 0}
   <div class="container">
     <span class="section-label">YOUR FEAR</span>
     <h2 class="section-title">
-      その不安、<span class="em">先回りでお答えします。</span>
+      その不安、<br class="sp-br"><span class="em">先回りでお答えします。</span>
     </h2>
     <p class="section-desc">
       申し込む前に、みなさん同じことを心配されています。
