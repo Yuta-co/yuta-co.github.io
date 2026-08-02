@@ -134,6 +134,48 @@ a{color:inherit;text-decoration:none}
   text-shadow:none;
 }
 .fv-rating-badge .text strong{color:var(--burgundy-dark);font-size:13px;margin-right:2px}
+.fv-offer-badge{
+  position:absolute;top:14px;right:14px;
+  z-index:2;
+  width:78px;height:78px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#FFE55C 0%,#FFC93C 100%);
+  color:var(--navy-dark);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;line-height:1.1;
+  box-shadow:0 6px 18px rgba(0,0,0,.28),0 0 0 3px rgba(255,255,255,.9);
+  transform:rotate(-8deg);
+  animation:offerBadgePop .6s ease-out .3s both,offerBadgePulse 2.4s ease-in-out 1s infinite;
+}
+@keyframes offerBadgePop{
+  from{transform:rotate(-8deg) scale(.4);opacity:0}
+  to{transform:rotate(-8deg) scale(1);opacity:1}
+}
+@keyframes offerBadgePulse{
+  0%,100%{box-shadow:0 6px 18px rgba(0,0,0,.28),0 0 0 3px rgba(255,255,255,.9),0 0 0 0 rgba(255,201,60,.6)}
+  50%{box-shadow:0 6px 18px rgba(0,0,0,.28),0 0 0 3px rgba(255,255,255,.9),0 0 0 12px rgba(255,201,60,0)}
+}
+.fv-offer-badge .lbl{
+  font-size:9px;font-weight:900;letter-spacing:.05em;
+  opacity:.85;margin-bottom:1px;
+}
+.fv-offer-badge .old{
+  font-size:9px;text-decoration:line-through;
+  opacity:.7;margin-bottom:1px;
+}
+.fv-offer-badge .price{
+  font-family:'Playfair Display',serif;
+  font-size:26px;font-weight:900;line-height:1;
+}
+.fv-offer-badge .price .yen{font-size:12px;margin-left:1px}
+@media(min-width:768px){
+  .fv-offer-badge{width:98px;height:98px;top:20px;right:20px}
+  .fv-offer-badge .lbl{font-size:10px}
+  .fv-offer-badge .old{font-size:10px}
+  .fv-offer-badge .price{font-size:34px}
+  .fv-offer-badge .price .yen{font-size:14px}
+}
 @media(min-width:768px){
   .fv-rating-badge{padding:8px 18px;gap:10px;margin-top:16px}
   .fv-rating-badge .stars{font-size:15px}
@@ -268,6 +310,78 @@ section{padding:70px 0}
 @media(min-width:768px){
   .section-title{font-size:34px}
   .section-desc{font-size:15px}
+}
+
+/* -------- Sub FV (For Pilates Users) -------- */
+.sub-fv{
+  background:linear-gradient(180deg,var(--offwhite) 0%,var(--beige-light) 100%);
+  padding:56px 0 60px;
+  position:relative;
+  overflow:hidden;
+}
+.sub-fv:before{
+  content:"";
+  position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:60px;height:1px;
+  background:var(--burgundy);
+  opacity:.5;
+}
+.sub-fv-inner{
+  max-width:720px;margin:0 auto;padding:0 20px;
+  text-align:center;
+  position:relative;
+}
+.sub-fv-label{
+  display:inline-block;
+  font-family:'Playfair Display',serif;
+  font-size:11px;font-weight:700;
+  letter-spacing:.25em;
+  color:var(--burgundy);
+  padding:5px 14px;
+  border:1px solid rgba(199,144,127,.4);
+  border-radius:20px;
+  margin-bottom:22px;
+  background:#fff;
+}
+.sub-fv-title{
+  font-size:22px;font-weight:900;
+  color:var(--navy);line-height:1.55;
+  letter-spacing:.02em;
+  margin-bottom:20px;
+}
+.sub-fv-title .em{
+  background:linear-gradient(transparent 62%,rgba(199,144,127,.35) 62%);
+  padding:0 3px;
+}
+.sub-fv-body{
+  font-size:14px;line-height:2;
+  color:var(--text);
+  letter-spacing:.02em;
+  margin-bottom:24px;
+}
+.sub-fv-body strong{
+  display:block;
+  color:var(--burgundy-dark);
+  font-size:16px;font-weight:900;
+  margin:10px auto 4px;
+  letter-spacing:.03em;
+}
+.sub-fv-cta-note{
+  font-size:12px;color:var(--text-muted);
+  letter-spacing:.05em;
+  margin-top:4px;
+}
+.sub-fv-cta-note a{
+  color:var(--burgundy);
+  font-weight:700;
+  border-bottom:1px solid rgba(199,144,127,.5);
+  padding-bottom:1px;
+}
+@media(min-width:768px){
+  .sub-fv{padding:72px 0 76px}
+  .sub-fv-title{font-size:28px;line-height:1.6}
+  .sub-fv-body{font-size:15px}
+  .sub-fv-body strong{font-size:18px}
 }
 
 /* -------- Trouble section (Ranking TOP5) -------- */
@@ -666,6 +780,14 @@ section{padding:70px 0}
   color:var(--beige);
   line-height:1;margin-bottom:8px;
 }
+.reason-hook{
+  display:inline-block;
+  background:var(--burgundy);color:#fff;
+  font-size:11px;font-weight:900;letter-spacing:.08em;
+  padding:5px 12px;border-radius:20px;
+  margin-bottom:12px;
+  line-height:1.3;
+}
 .reason-title{font-size:22px;font-weight:900;color:var(--navy);line-height:1.4;margin-bottom:14px}
 .reason-title .em{background:linear-gradient(transparent 60%,rgba(217,196,187,.6) 60%)}
 .reason-text{font-size:14px;line-height:1.9;color:var(--text-muted)}
@@ -857,36 +979,154 @@ section{padding:70px 0}
 
 /* -------- Price -------- */
 .price{background:var(--offwhite)}
-.price-cards{max-width:700px;margin:0 auto;display:grid;gap:16px}
+.price-relief{
+  max-width:720px;margin:0 auto 32px;
+  background:#fff;
+  border-left:4px solid var(--burgundy);
+  border-radius:8px;
+  padding:16px 20px;
+  display:flex;align-items:center;gap:14px;
+  box-shadow:0 4px 12px rgba(107,78,94,.06);
+}
+.price-relief-icon{
+  flex-shrink:0;
+  width:40px;height:40px;
+  border-radius:50%;
+  background:var(--beige-light);color:var(--burgundy-dark);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;font-weight:900;
+}
+.price-relief-text{
+  flex:1;
+  font-size:13px;line-height:1.65;color:var(--text);
+}
+.price-relief-text strong{color:var(--navy);font-weight:900;display:block;margin-bottom:2px;font-size:14px}
+@media(min-width:768px){
+  .price-relief-text{font-size:14px}
+  .price-relief-text strong{font-size:15px}
+}
+.price-cards{max-width:720px;margin:0 auto;display:grid;gap:18px}
 .price-card{
-  background:#fff;border-radius:12px;padding:24px 20px;
+  background:#fff;border-radius:14px;padding:26px 22px;
   box-shadow:var(--shadow);
   border:2px solid transparent;
   position:relative;
+  display:flex;flex-direction:column;
 }
-.price-card.recommend{border-color:var(--burgundy)}
+.price-card.recommend{
+  border-color:var(--burgundy);
+  transform:scale(1);
+  box-shadow:0 12px 32px rgba(178,120,102,.18);
+}
 .price-recommend-badge{
-  position:absolute;top:-12px;right:20px;
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);
   background:var(--burgundy);color:#fff;
-  padding:4px 14px;border-radius:20px;
-  font-size:11px;font-weight:900;letter-spacing:.05em;
+  padding:5px 16px;border-radius:20px;
+  font-size:11px;font-weight:900;letter-spacing:.08em;
+  white-space:nowrap;
+  box-shadow:0 4px 10px rgba(178,120,102,.35);
 }
-.price-plan{font-size:12px;color:var(--text-muted);letter-spacing:.1em;margin-bottom:4px}
-.price-name{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:12px}
-.price-value{display:flex;align-items:baseline;gap:6px;margin-bottom:14px}
-.price-num{font-size:36px;font-weight:900;color:var(--burgundy);line-height:1}
-.price-yen{font-size:16px;font-weight:700;color:var(--burgundy)}
-.price-period{font-size:13px;color:var(--text-muted)}
-.price-feat{list-style:none}
-.price-feat li{font-size:13px;padding:6px 0 6px 22px;position:relative;color:var(--text-muted)}
+.price-plan{font-size:11px;color:var(--text-muted);letter-spacing:.15em;margin-bottom:4px;font-weight:700}
+.price-name{
+  font-size:18px;font-weight:900;color:var(--navy);
+  margin-bottom:16px;padding-bottom:12px;
+  border-bottom:1px dashed var(--beige);
+}
+.price-per{
+  display:flex;align-items:baseline;justify-content:center;
+  gap:3px;
+  margin-bottom:6px;
+}
+.price-per-label{
+  font-size:11px;color:var(--text-muted);
+  letter-spacing:.1em;margin-right:4px;
+  font-weight:700;
+}
+.price-per-num{
+  font-family:'Playfair Display',serif;
+  font-size:42px;font-weight:900;color:var(--burgundy);
+  line-height:1;letter-spacing:.01em;
+}
+.price-per-yen{font-size:16px;font-weight:900;color:var(--burgundy);margin-left:2px}
+.price-per-unit{font-size:12px;color:var(--text-muted);margin-left:2px}
+.price-monthly{
+  text-align:center;
+  font-size:12px;color:var(--text-muted);
+  margin-bottom:16px;
+  padding:6px 10px;
+  background:var(--offwhite);
+  border-radius:6px;
+  letter-spacing:.02em;
+}
+.price-monthly strong{color:var(--navy);font-weight:700}
+.price-feat{list-style:none;flex:1}
+.price-feat li{font-size:13px;padding:6px 0 6px 22px;position:relative;color:var(--text)}
 .price-feat li:before{content:"◯";color:var(--burgundy);position:absolute;left:0;top:6px;font-size:12px;font-weight:900}
+
+.price-flex{
+  max-width:720px;margin:20px auto 0;
+  display:grid;grid-template-columns:1fr;gap:14px;
+}
+.price-flex-card{
+  background:#fff;
+  border:1.5px dashed var(--burgundy);
+  border-radius:12px;
+  padding:18px 20px;
+  display:flex;align-items:center;gap:16px;
+}
+.price-flex-icon{
+  flex-shrink:0;
+  width:44px;height:44px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--beige) 0%,var(--beige-light) 100%);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--burgundy-dark);font-weight:900;font-size:18px;
+}
+.price-flex-body{flex:1;min-width:0}
+.price-flex-title{
+  font-size:14px;font-weight:900;color:var(--navy);
+  margin-bottom:4px;letter-spacing:.02em;
+}
+.price-flex-desc{
+  font-size:12px;color:var(--text-muted);line-height:1.6;
+}
+.price-flex-desc strong{color:var(--burgundy);font-weight:900}
+@media(min-width:600px){
+  .price-flex{grid-template-columns:1fr 1fr}
+}
+
+.price-fee-highlight{
+  max-width:720px;margin:24px auto 0;
+  background:linear-gradient(135deg,#FFF7A3 0%,#FFE55C 100%);
+  border-radius:12px;
+  padding:16px 20px;text-align:center;
+  border:1px solid rgba(230,212,0,.4);
+  box-shadow:0 6px 18px rgba(255,201,60,.25);
+}
+.price-fee-highlight-label{
+  font-size:11px;font-weight:900;color:var(--navy-dark);
+  letter-spacing:.15em;margin-bottom:4px;
+}
+.price-fee-highlight-text{
+  font-size:15px;font-weight:900;color:var(--navy-dark);
+  line-height:1.5;
+}
+.price-fee-highlight-text s{color:var(--text-muted);opacity:.6;font-weight:700;margin-right:4px}
+.price-fee-highlight-text strong{color:var(--burgundy-dark);font-size:22px;margin:0 3px;font-family:'Playfair Display',serif}
+.price-fee-highlight-note{
+  font-size:10px;color:var(--text-muted);margin-top:4px;
+  letter-spacing:.02em;
+}
 .price-note{
-  max-width:700px;margin:24px auto 0;
-  font-size:12px;color:var(--text-muted);text-align:center;line-height:1.7;
+  max-width:720px;margin:20px auto 0;
+  font-size:11px;color:var(--text-muted);text-align:center;line-height:1.75;
 }
 @media(min-width:768px){
-  .price-cards{grid-template-columns:repeat(3,1fr);gap:20px}
-  .price-num{font-size:32px}
+  .price-cards{grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  .price-card.recommend{transform:scale(1.03)}
+  .price-per-num{font-size:46px}
+  .price-fee-highlight-text{font-size:17px}
+  .price-fee-highlight-text strong{font-size:26px}
 }
 
 /* -------- FAQ -------- */
@@ -940,6 +1180,21 @@ section{padding:70px 0}
   margin-bottom:4px;
 }
 .access-value{font-size:15px;color:var(--navy);font-weight:500;line-height:1.6}
+.access-map{
+  max-width:700px;margin:16px auto 0;
+  border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow);
+  aspect-ratio:16/10;
+  background:var(--beige-light);
+}
+.access-map iframe{width:100%;height:100%;border:0;display:block}
+.access-map-link{
+  display:block;text-align:center;
+  max-width:700px;margin:12px auto 0;
+  font-size:13px;color:var(--burgundy);font-weight:700;
+  letter-spacing:.03em;
+}
+.access-map-link:hover{text-decoration:underline}
 
 /* -------- Final CTA -------- */
 .final-cta{
@@ -1049,11 +1304,17 @@ section{padding:70px 0}
 <section class="fv">
   <div class="fv-inner">
     <p class="fv-eyebrow">
-      「ダイエットが続かない」を、浦和で終わりに。<br>
-      <span class="em">整える × 締める</span>、両立できる唯一の場所へ。
+      鏡の前で、ため息をつく毎日を、浦和で終わりに。<br>
+      <span class="em">整えるピラティス × 締めるトレーニング</span>で、<br>
+      "魅せる"体へ、プロと二人三脚で。
     </p>
     <div class="fv-hero">
       <img src="images/fv-main.jpg" alt="TRINITY URAWA — 浦和のマンツーマン専用スタジオ">
+      <div class="fv-offer-badge" aria-label="初回体験 通常7,700円が今だけ0円">
+        <span class="lbl">初回体験</span>
+        <span class="old">¥7,700</span>
+        <span class="price">0<span class="yen">円</span></span>
+      </div>
       <div class="fv-hero-overlay">
         <div class="fv-brand">
           TRINITY URAWA
@@ -1075,13 +1336,33 @@ section{padding:70px 0}
     </div>
     <div class="fv-cta-wrap">
       <a href="https://lin.ee/nzNq47o" class="btn-cta" target="_blank" rel="noopener">
-        まずは無料で、体験してみる
+        無料体験を予約する
         <span class="sub">＼ LINEで簡単1分予約 ／</span>
       </a>
       <p class="fv-note">
         初回体験 <s>通常 7,700円</s> → 今だけ <strong>0円</strong>
       </p>
     </div>
+  </div>
+</section>
+
+<!-- ============ Sub FV (For Pilates Users) ============ -->
+<section class="sub-fv">
+  <div class="sub-fv-inner">
+    <span class="sub-fv-label">FOR PILATES USERS</span>
+    <h2 class="sub-fv-title">
+      「ピラティスだけ」では、<br>
+      <span class="em">変わりきれなかった</span>、あなたへ。
+    </h2>
+    <p class="sub-fv-body">
+      "整う"の心地よさは、もう知っている。<br>
+      でも鏡に映る体は、去年と同じまま──
+      <strong>ピラティスの上に、"締める"を重ねる。</strong>
+      浦和で唯一、その掛け合わせが叶う場所。
+    </p>
+    <p class="sub-fv-cta-note">
+      → <a href="#reasons">TRINITYの"掛け合わせ"設計を見る</a>
+    </p>
   </div>
 </section>
 
@@ -1186,6 +1467,16 @@ section{padding:70px 0}
       放置すればするほど、体は変わりにくくなる。
       <strong>変えられるのは、今この瞬間だけ。</strong>
     </p>
+    <div class="mid-cta">
+      <p class="mid-cta-lead">
+        <strong>一つでも当てはまったあなたへ。</strong>
+        まずは、7,700円→0円の体験で今の体を知ることから。
+      </p>
+      <a href="https://lin.ee/nzNq47o" class="btn-cta" target="_blank" rel="noopener">
+        無料体験を予約する
+        <span class="sub">＼ LINEで簡単1分予約 ／</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -1233,7 +1524,7 @@ section{padding:70px 0}
         まずは、今の自分を知ることから始めましょう。
       </p>
       <a href="https://lin.ee/nzNq47o" class="btn-cta" target="_blank" rel="noopener">
-        まずは無料体験を予約する
+        無料体験を予約する
         <span class="sub">＼ LINEで簡単1分予約 ／</span>
       </a>
       <p class="future-disclaimer">
@@ -1305,6 +1596,7 @@ section{padding:70px 0}
       <div class="reason-img"><img src="images/method-02.jpg" alt="完全マンツーマン指導"></div>
       <div>
         <div class="reason-num">01</div>
+        <span class="reason-hook">▶ 挫折率9割の壁を、超えるために</span>
         <h3 class="reason-title">完全マンツーマン。<br><span class="em">プロが横で見るから続く。</span></h3>
         <p class="reason-text">
           あなた専属のトレーナーが、フォーム・強度・進捗を毎回細かく調整。「今日はきつい」「ここが痛い」に合わせて、その場でメニューを最適化します。24時間ジムで挫折した方でも「気づいたら続いていた」を実現できる仕組みです。
@@ -1316,6 +1608,7 @@ section{padding:70px 0}
       <div class="reason-img"><img src="images/method-01.jpg" alt="ピラティスリフォーマー"></div>
       <div>
         <div class="reason-num">02</div>
+        <span class="reason-hook">▶ "頑張ってるのに変わらない"の正体</span>
         <h3 class="reason-title">"なんとなく"で終わらせない<br><span class="em">科学的アプローチ。</span></h3>
         <p class="reason-text">
           解剖学・運動学に基づき、あなたの体・目標・生活に合わせてトレーニングを再構築。「なぜこの動きなのか」を毎回明確に説明するので、家でも自分で正しく動けるようになります。ただ汗を流すだけの時間では終わりません。
@@ -1327,6 +1620,7 @@ section{padding:70px 0}
       <div class="reason-img"><img src="images/method-04.jpg" alt="ピラティス × ウェイトトレーニングの掛け合わせ"></div>
       <div>
         <div class="reason-num">03</div>
+        <span class="reason-hook">▶ 浦和で唯一の"掛け合わせ"設計</span>
         <h3 class="reason-title">整えるピラティス × 締めるトレーニング。<br><span class="em">"魅せる"体は、掛け合わせから。</span></h3>
         <p class="reason-text">
           ピラティスだけでは「整う」ところで頭打ち。逆に筋トレだけでは体が硬くなる。TRINITYは<strong>ピラティスで姿勢・体幹を整えたうえで、フリーウェイトで締める</strong>設計。1つの空間で両方できるから、"魅せる"体に一気に近づきます。
@@ -1338,6 +1632,7 @@ section{padding:70px 0}
       <div class="reason-img"><img src="images/method-03.jpg" alt="本格トレーニング機材"></div>
       <div>
         <div class="reason-num">04</div>
+        <span class="reason-hook">▶ 24時間ジムには無い、プロ仕様</span>
         <h3 class="reason-title">プロが使う<span class="em">本格機材</span>を、<br>あなたのために。</h3>
         <p class="reason-text">
           ピラティスリフォーマー、キャデラック、フリーウェイト。24時間ジムでは触れられない専用機材を、プロの指導のもとで使えるのはTRINITYだけ。「効いてる感」ではなく、確実に効かせる。
@@ -1572,59 +1867,109 @@ section{padding:70px 0}
       料金プラン
     </h2>
     <p class="section-desc">
-      あなたのペース・目標に合わせて選べる、シンプルな料金設計。
+      「1回あたり」で選べる、シンプル設計。月額の縛りに不安がある方も安心してください。
     </p>
+
+    <div class="price-relief">
+      <div class="price-relief-icon">◎</div>
+      <div class="price-relief-text">
+        <strong>「続けられるかまだ不安…」というあなたへ</strong>
+        月額プランのほかに、<strong style="color:var(--burgundy)">都度払い（1回ずつ）</strong>や<strong style="color:var(--burgundy)">回数券</strong>もご用意。ライフスタイルに合わせて選べます。
+      </div>
+    </div>
+
     <div class="price-cards">
       <div class="price-card">
-        <div class="price-plan">LIGHT / 月2回</div>
+        <div class="price-plan">LIGHT ／ 月2回</div>
         <div class="price-name">ライト</div>
-        <div class="price-value">
-          <span class="price-num">22,000</span>
-          <span class="price-yen">円</span>
-          <span class="price-period">/ 月・税込</span>
+        <div class="price-per">
+          <span class="price-per-label">1回</span>
+          <span class="price-per-num">11,000</span>
+          <span class="price-per-yen">円</span>
         </div>
+        <div class="price-monthly">月額 <strong>22,000円</strong>（税込・月2回）</div>
         <ul class="price-feat">
           <li>月2回 マンツーマン</li>
-          <li>1回あたり 11,000円</li>
           <li>まずは無理なく始めたい方へ</li>
+          <li>2週に1回ペースで習慣化</li>
         </ul>
       </div>
       <div class="price-card recommend">
-        <span class="price-recommend-badge">人気No.1</span>
-        <div class="price-plan">STANDARD / 月4回</div>
+        <span class="price-recommend-badge">★ 人気No.1</span>
+        <div class="price-plan">STANDARD ／ 月4回</div>
         <div class="price-name">スタンダード</div>
-        <div class="price-value">
-          <span class="price-num">39,600</span>
-          <span class="price-yen">円</span>
-          <span class="price-period">/ 月・税込</span>
+        <div class="price-per">
+          <span class="price-per-label">1回</span>
+          <span class="price-per-num">9,900</span>
+          <span class="price-per-yen">円</span>
         </div>
+        <div class="price-monthly">月額 <strong>39,600円</strong>（税込・月4回）</div>
         <ul class="price-feat">
-          <li>月4回 マンツーマン（週1回ペース）</li>
-          <li>1回あたり 9,900円</li>
+          <li>月4回 マンツーマン（週1ペース）</li>
           <li>効果を実感するための最適ペース</li>
+          <li>3ヶ月で変化を目指す方に</li>
         </ul>
       </div>
       <div class="price-card">
-        <div class="price-plan">PREMIUM / 月8回</div>
+        <div class="price-plan">PREMIUM ／ 月8回</div>
         <div class="price-name">プレミアム</div>
-        <div class="price-value">
-          <span class="price-num">88,000</span>
-          <span class="price-yen">円</span>
-          <span class="price-period">/ 月・税込</span>
+        <div class="price-per">
+          <span class="price-per-label">1回</span>
+          <span class="price-per-num">11,000</span>
+          <span class="price-per-yen">円</span>
         </div>
+        <div class="price-monthly">月額 <strong>88,000円</strong>（税込・月8回）</div>
         <ul class="price-feat">
-          <li>月8回 マンツーマン（週2回ペース）</li>
+          <li>月8回 マンツーマン（週2ペース）</li>
           <li>毎週の食事指導付き</li>
           <li>LINE個別相談</li>
           <li>本気で結果を出したい方へ</li>
         </ul>
       </div>
     </div>
+
+    <div class="price-flex">
+      <div class="price-flex-card">
+        <div class="price-flex-icon">¥</div>
+        <div class="price-flex-body">
+          <div class="price-flex-title">都度払い</div>
+          <div class="price-flex-desc"><strong>1回 13,500円</strong>／月額の縛りなし。まずは月1回から試したい方に。</div>
+        </div>
+      </div>
+      <div class="price-flex-card">
+        <div class="price-flex-icon">◆</div>
+        <div class="price-flex-body">
+          <div class="price-flex-title">回数券</div>
+          <div class="price-flex-desc"><strong>12回・24回券</strong>／有効期限内でご自身のペースで通えます。</div>
+        </div>
+      </div>
+      <div class="price-flex-card">
+        <div class="price-flex-icon">♥</div>
+        <div class="price-flex-body">
+          <div class="price-flex-title">ペアプラン</div>
+          <div class="price-flex-desc">お二人で一緒に。ご夫婦・ご友人・親子など、お一人あたりお得にご利用いただけます。</div>
+        </div>
+      </div>
+      <div class="price-flex-card">
+        <div class="price-flex-icon">◉</div>
+        <div class="price-flex-body">
+          <div class="price-flex-title">食事指導オプション</div>
+          <div class="price-flex-desc">トレーニング効果を最大化。目的に応じて追加可能。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="price-fee-highlight">
+      <div class="price-fee-highlight-label">▼ 入会金キャンペーン ▼</div>
+      <div class="price-fee-highlight-text">
+        入会金 <s>22,000円</s> → 体験当日ご入会で <strong>0</strong>円
+      </div>
+      <div class="price-fee-highlight-note">※ 事務手数料 2,200円のみ／表示価格はすべて税込</div>
+    </div>
+
     <p class="price-note">
-      ※ 別途、入会金 <span style="text-decoration:line-through">22,000円</span> ／ 体験当日ご入会で <strong style="color:var(--burgundy)">0円</strong>（事務手数料 2,200円のみ）<br>
-      ※ 表示価格はすべて税込です<br>
-      ※ 都度払い（1回13,500円）・回数券（12回/24回）・家族ペアプラン・食事指導オプションもございます<br>
-      ※ 完全予約制
+      ※ 完全予約制／会員サイト「hacomono」から24時間予約可能<br>
+      ※ 都度払い・回数券・ペアプラン・食事指導の詳細は体験時にご案内します
     </p>
   </div>
 </section>
@@ -1696,6 +2041,17 @@ section{padding:70px 0}
         <div class="access-value">JR浦和駅より徒歩10分</div>
       </div>
     </div>
+    <div class="access-map">
+      <iframe
+        src="https://www.google.com/maps?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E5%89%8D%E5%9C%B03-8-17&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="TRINITY URAWA 地図"></iframe>
+    </div>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E5%89%8D%E5%9C%B03-8-17"
+       class="access-map-link" target="_blank" rel="noopener">
+      ▶ Googleマップで道順を見る
+    </a>
   </div>
 </section>
 
