@@ -8,6 +8,25 @@
 <meta property="og:title" content="【体験0円】TRINITY URAWA｜浦和のプロが選ぶ完全マンツーマンジム">
 <meta property="og:description" content="浦和で唯一、プロアスリートを支えるトレーナーの完全マンツーマン指導。">
 <meta property="og:image" content="images/fv-main.jpg">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1374113277513322');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1374113277513322&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
@@ -2119,6 +2138,19 @@ document.querySelectorAll('.faq-item').forEach(item => {
     item.classList.toggle('open');
   });
 });
+
+// Meta Pixel: LINE CTAクリックをLead発火。ページロード単位で1回のみ。
+(function(){
+  var leadFired = false;
+  document.addEventListener('click', function(e){
+    var link = e.target.closest && e.target.closest('a[href*="lin.ee"]');
+    if(!link) return;
+    if(leadFired) return;
+    if(typeof fbq !== 'function') return;
+    leadFired = true;
+    try { fbq('track', 'Lead'); } catch(_){}
+  }, true);
+})();
 </script>
 </body>
 </html>
