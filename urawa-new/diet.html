@@ -1,27 +1,47 @@
 <!doctype html>
 <html lang="ja">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="浦和の完全予約制パーソナルジム TRINITY URAWA。筋力トレーニング・ピラティス・コンディショニングから、あなたの身体と生活に合う身体づくりを。"><title>TRINITY URAWA｜ダイエット・身体づくり</title><link rel="stylesheet" href="diet-assets/style.css?v=3"><link rel="stylesheet" href="diet-assets/lp-type-final.css?v=1"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="浦和の完全予約制パーソナルジム TRINITY URAWA。筋力トレーニング・ピラティス・コンディショニングから、あなたの身体と生活に合う身体づくりを。"><title>TRINITY URAWA｜ダイエット・身体づくり</title><link rel="stylesheet" href="diet-assets/style.css?v=3"><link rel="stylesheet" href="diet-assets/lp-type-final.css?v=1"><style>
+.hero.hero-women{background:#222624}
+.hero.hero-women .hero-photo{object-position:54% 45%;filter:brightness(.91) saturate(.76)}
+.hero.hero-women::before{background:linear-gradient(90deg,#222624f1 0%,#222624b5 30%,#22262426 76%),linear-gradient(0deg,#222624e6 0%,transparent 48%,#22262477 100%)}
+@media(max-width:760px){.hero.hero-women .hero-photo{object-position:56% 34%}.hero.hero-women::before{background:linear-gradient(0deg,#222624 0%,#222624e2 22%,#22262436 66%,#2226249a 100%)}}
+.diet-offer:has(.diet-offer-price):not([hidden]){width:max-content;max-width:100%;grid-template-columns:auto auto;gap:12px;justify-content:start}
+@media(max-width:350px){.diet-offer:has(.diet-offer-price):not([hidden]){gap:8px}}
+.diet-ui-icon{width:.9em;height:.9em;vertical-align:-.08em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.diet-access-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px;list-style:none;padding:0;margin:22px 0 0;font-size:16px;line-height:1.55}.diet-access-facts li{padding:7px 14px;border:1px solid #c4bcae;border-radius:999px;color:#222624;background:#f4f0e9}.diet-map{margin-top:16px;width:100%;overflow:hidden;border-radius:14px;background:#eae7df}.diet-map iframe{display:block;width:100%;height:clamp(280px,40vw,400px);border:0}
+/* Women's diet LP: display typography and visual section labels */
+@media screen{
+body h1[data-lp-headline],body h2[data-lp-headline],body h3{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+body .section-tag{position:relative;isolation:isolate;display:flex;align-items:center;min-height:53px;width:max-content;max-width:100%;padding:0 0 0 .38em;margin-bottom:20px;font-size:clamp(23px,5vw,30px);line-height:1.25;letter-spacing:.10em}
+body .section-tag>span:first-child{position:absolute;inset-inline-start:-.04em;inset-block-start:50%;transform:translateY(-50%);z-index:-1;display:block;opacity:.20;font-size:2.65em;line-height:1;font-family:var(--en),sans-serif;border:0;background:none;padding:0;color:inherit}
+body .diet-offer-price{color:#795016}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+body .diet-offer-price b,body .diet-offer-price>span{background:linear-gradient(165deg,#a5742c 5%,#74470f 63%,#4e2f0e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+}
+@media(max-width:400px){body .section-tag{margin-bottom:16px}}
+}
+</style></head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-<header class="topbar"><a class="logo" href="#top">TRINITY<span>URAWA</span></a><div class="top-actions"><a class="top-cta" href="#trial">初回体験 <span aria-hidden="true">↗</span></a><div class="navarea"><button class="menu" type="button" aria-label="メニュー" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button><nav id="menu" hidden aria-label="ページ内メニュー"><a href="#concept">身体づくりの考え方</a><a href="#training">トレーニング</a><a href="#plans">プラン・料金</a><a href="#trial">初回体験</a><a href="#access">アクセス</a></nav></div></div></header>
+<header class="topbar"><a class="logo" href="#top">TRINITY<span>URAWA</span></a><div class="top-actions"><a class="top-cta" href="#trial">初回体験 <svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 3v9m-4-4 4 4 4-4"/></svg></a><div class="navarea"><button class="menu" type="button" aria-label="メニュー" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button><nav id="menu" hidden aria-label="ページ内メニュー"><a href="#concept">身体づくりの考え方</a><a href="#training">トレーニング</a><a href="#plans">プラン・料金</a><a href="#trial">初回体験</a><a href="#access">アクセス</a></nav></div></div></header>
 <main id="main">
-<section class="hero" id="top" aria-label="TRINITY URAWAのダイエット・身体づくり">
-<img class="hero-photo" src="diet-assets/img/hero.webp" alt="TRINITYのジムでトレーニングする様子" fetchpriority="high">
+<section class="hero hero-women" id="top" aria-label="TRINITY URAWAのダイエット・身体づくり">
+<img class="hero-photo" src="diet-assets/img/hero-women.webp" alt="TRINITYのジムでトレーニングする様子" fetchpriority="high">
 <div class="hero-inner">
 <p class="eyebrow"><span></span> URAWA PERSONAL GYM</p>
-<p class="display" aria-hidden="true">MAKE IT<br>YOURS.</p>
+<p class="display" aria-hidden="true">FIND YOUR<br>STRIDE.</p>
 <h1 data-lp-headline>続けられる運動で、<br>引き締まった身体へ。</h1>
 <a class="diet-offer" href="#trial" data-december hidden>
-<span class="diet-offer-copy"><span class="diet-offer-deadline"><span>12月中</span></span><span class="diet-offer-label">初回体験60分</span><span class="diet-offer-normal">通常 <s>7,700円</s>（税込）</span></span>
-<span class="diet-offer-price"><b>0</b><span>円</span></span><span class="diet-offer-arrow" aria-hidden="true">↗</span>
+<span class="diet-offer-copy"><span class="diet-offer-deadline"><span>12月中の期間限定</span></span><span class="diet-offer-label">初回体験60分</span><span class="diet-offer-normal">通常 <s>7,700円</s>（税込）</span></span>
+<span class="diet-offer-price"><b>0</b><span>円</span></span>
 </a>
-<a class="hero-cta" href="#trial" data-regular><span class="slice-label">TRIAL</span><span>初回体験 <b>60</b>分</span><span class="price"><b>7,700</b>円 <small>税込</small></span><span aria-hidden="true" class="forward">↗</span></a>
+<a class="hero-cta" href="#trial" data-regular><span class="slice-label">TRIAL</span><span>初回体験 <b>60</b>分</span><span class="price"><b>7,700</b>円 <small>税込</small></span><svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 3v9m-4-4 4 4 4-4"/></svg></a>
 </div>
 <a class="scroll" href="#concept" aria-label="次のセクションへ">SCROLL <span></span></a>
 </section>
 <section class="section manifesto" id="concept">
 <div class="section-tag"><span>01</span> CONCEPT</div>
-<div class="manifesto-inner"><div><h2 data-lp-headline><span class="lp-phrase">がむしゃらに</span><wbr><span class="lp-phrase">頑張るより、</span><br><span class="lp-phrase">自分に合う</span><wbr><span class="lp-phrase diet-accent">やり方を。</span></h2><p>体重は落ちたけれど、お腹まわりは気になる。運動を始めても、忙しくなると続かない。そんなときは、やることを増やすより、今の身体と生活に合う方法を探すところから。</p><p>TRINITYでは、身体の使い方を見ながら、筋力トレーニング・ピラティス・コンディショニングを組み合わせます。体重の数字だけでなく、姿勢や身体のライン、日常で感じる動きやすさも目標にします。</p><a class="text-link" href="#training">トレーニングを見る <span aria-hidden="true">↗</span></a></div>
+<div class="manifesto-inner"><div><h2 data-lp-headline><span class="lp-phrase">がむしゃらに</span><wbr><span class="lp-phrase">頑張るより、</span><br><span class="lp-phrase">自分に合う</span><wbr><span class="lp-phrase diet-accent">やり方を。</span></h2><p>体重は落ちたけれど、お腹まわりは気になる。運動を始めても、忙しくなると続かない。そんなときは、やることを増やすより、今の身体と生活に合う方法を探すところから。</p><p>TRINITYでは、身体の使い方を見ながら、筋力トレーニング・ピラティス・コンディショニングを組み合わせます。体重の数字だけでなく、姿勢や身体のライン、日常で感じる動きやすさも目標にします。</p><a class="text-link" href="#training">トレーニングを見る <svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 3v9m-4-4 4 4 4-4"/></svg></a></div>
 <figure class="manifesto-photo"><img loading="lazy" decoding="async" src="diet-assets/img/session.webp" alt="マシンを使い、トレーナーと一緒に身体を動かす様子"><figcaption>PERSONAL TRAINING / TRINITY URAWA</figcaption></figure></div>
 </section>
 <div class="ribbon" aria-hidden="true"><span>YOUR BODY. YOUR PACE.</span><span>YOUR BODY. YOUR PACE.</span><span>YOUR BODY. YOUR PACE.</span></div>
@@ -46,7 +66,7 @@
 <section class="place" aria-labelledby="place-title"><img src="diet-assets/img/space.webp" alt="TRINITY URAWAのジム内観" loading="lazy" decoding="async"><div><p class="section-tag"><span>03</span> SPACE</p><h2 id="place-title" data-lp-headline><span class="lp-phrase">一人ひとりの</span><wbr><span class="lp-phrase">ための、</span><br><span class="lp-phrase">予約制の空間。</span></h2><p>マンツーマンで、動きや負荷をその場で調整。筋力トレーニングとマシンピラティスを、同じ施設で受けられます。</p></div></section>
 <section class="section plans" id="plans"><div class="section-tag"><span>04</span> PLAN</div><div class="section-head"><h2 data-lp-headline>入会後の通い方。</h2><p>目標だけでなく、続けられる頻度も大切に。初回体験で、今の運動量や生活リズムを伺ってからご提案します。</p></div>
 <div class="plan-grid"><article class="plan"><p class="plan-name">ライト</p><h3>月<b>2</b>回</h3><p>月2回から無理なく始めたい方へ。</p><div class="plan-amount"><b>22,000</b>円<small>／月・税込</small></div></article><article class="plan featured"><p class="plan-name">スタンダード</p><h3>月<b>4</b>回</h3><p>週1回のペースをつくりたい方へ。</p><div class="plan-amount"><b>39,600</b>円<small>／月・税込</small></div></article><article class="plan"><p class="plan-name">プレミアム</p><h3>月<b>8</b>回</h3><p>運動に加え、毎週の食事指導も受けたい方へ。</p><div class="plan-amount"><b>88,000</b>円<small>／月・税込</small></div></article></div>
-<p class="fine">入会金22,000円（体験当日の入会は11,000円）・事務手数料2,200円。いずれも税込。担当者を指名する場合は料金が変わります。<br><a href="https://trinity-gym.com/index.html#pricing">公式の料金表を見る ↗</a></p></section>
+<p class="fine">入会金22,000円（体験当日の入会は11,000円）・事務手数料2,200円。いずれも税込。担当者を指名する場合は料金が変わります。<br><a href="https://trinity-gym.com/index.html#pricing">公式の料金表を見る <svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M3 8h9m-4-4 4 4-4 4"/></svg></a></p></section>
 <section class="section trial" id="trial"><div class="section-tag"><span>05</span> TRIAL</div><div class="trial-head"><h2 data-lp-headline><span class="lp-phrase">まずは、</span><br><span class="lp-phrase">今の身体を知る</span><wbr><span class="lp-phrase">60分。</span></h2><div class="diet-trial-promo" data-december hidden>
 <div class="diet-trial-context">
 <p class="diet-offer-deadline"><span>12月中</span></p>
@@ -55,9 +75,12 @@
 </div>
 <div class="diet-trial-highlight"><span class="diet-trial-now">今だけ</span><p class="diet-offer-price"><b>0</b><span>円</span></p></div>
 </div><p class="trial-amount" data-regular><b>7,700</b>円 <small>税込</small></p></div>
-<div class="trial-links"><a class="action ghost" data-regular href="https://vita-health.hacomono.jp/register/?h_studio_code=S0001">Webで体験予約へ<span aria-hidden="true">↗</span></a><a class="action line" href="https://lin.ee/PmbKvZA">LINEで初回体験を相談<span class="triangle" aria-hidden="true"></span></a></div><p class="line-note">公式LINEで「初回体験」と送ってください。</p>
+<div class="trial-links"><a class="action ghost" data-regular href="https://vita-health.hacomono.jp/register/?h_studio_code=S0001">Webで体験予約へ<svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M3 8h9m-4-4 4 4-4 4"/></svg></a><a class="action line" href="https://lin.ee/PmbKvZA">LINEで初回体験を相談<span class="triangle" aria-hidden="true"></span></a></div><p class="line-note">公式LINEで「初回体験」と送ってください。</p>
 <ol class="timeline"><li><b>01</b><div><h3>体験の日程を決める</h3><p data-december hidden>12月の無料体験は、公式LINEに「初回体験」と送って日程をご相談ください。</p><p data-regular>Webは会員登録後に日時を選択。先に相談したい方はLINEへ。</p></div></li><li><b>02</b><div><h3>目標と普段の過ごし方を伺う</h3><p>気になる部位や、これまで続けにくかったことから。</p></div></li><li><b>03</b><div><h3>動きを確認し、トレーニングを体験</h3><p>実際に身体を動かしながら、今の状態に合うメニューを試します。</p></div></li></ol></section>
-<section class="section access" id="access"><div class="section-tag"><span>06</span> ACCESS</div><h2 data-lp-headline>TRINITY URAWA</h2><p>完全予約制パーソナルジム・浦和</p><a class="text-link" href="https://trinity-gym.com/index.html#access">店舗情報・アクセスを見る <span aria-hidden="true">↗</span></a></section>
+<section class="section access" id="access"><div class="section-tag"><span>06</span> ACCESS</div><h2 data-lp-headline>TRINITY URAWA</h2><p>完全予約制パーソナルジム・浦和</p><a class="text-link" href="https://trinity-gym.com/index.html#access">店舗情報・アクセスを見る <svg class="diet-ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M3 8h9m-4-4 4 4-4 4"/></svg></a>
+<ul class="diet-access-facts" aria-label="駅からの所要時間と駐車場"><li>JR浦和駅 東口から徒歩<strong>10分</strong></li><li>駐車場あり</li></ul>
+<div class="diet-map"><iframe title="Googleマップ｜TRINITY URAWA 浦和2号店の位置" src="https://maps.google.com/maps?q=TRINITY%20URAWA%20%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E5%89%8D%E5%9C%B03-8-17&amp;hl=ja&amp;z=16&amp;output=embed" loading="lazy" width="600" height="330" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</section>
 </main>
 <footer><a class="logo" href="#top">TRINITY<span>URAWA</span></a><span>PERSONAL GYM IN URAWA</span></footer>
 <script>const btn=document.querySelector('.menu'),menu=document.querySelector('#menu');function show(open){btn.setAttribute('aria-expanded',String(open));menu.hidden=!open}btn.addEventListener('click',()=>show(menu.hidden));menu.addEventListener('click',e=>{if(e.target.closest('a'))show(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){show(false);btn.focus()}});</script>
@@ -95,3 +118,4 @@
 })();
 </script>
 </body></html>
+
