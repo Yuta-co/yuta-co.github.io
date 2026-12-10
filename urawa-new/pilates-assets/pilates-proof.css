@@ -1,0 +1,38 @@
+/* Pilates hero typography and client voices */
+.hero h1#hero-title{font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-weight:600;font-size:clamp(23px,7.3vw,35px);letter-spacing:.018em;line-height:1.39}
+#hero-title .title-pre{font-size:.8em;letter-spacing:.13em;line-height:1.34}
+#hero-title .title-goal{font:inherit;white-space:normal;text-wrap:balance;word-break:normal;line-break:strict}
+#hero-title .pilates-phrase{white-space:nowrap;font:inherit}
+.pilates-voices{background:#f6efe4;color:#2b2522;padding-block:clamp(44px,8vw,66px);border-top:1px solid #ded2bf}
+.pilates-voices{background:#fbf7f0}
+.pilates-proof-head{text-align:center;margin-inline:auto;margin-bottom:24px;max-inline-size:32rem}
+.pilates-proof-head .eyebrow{margin:0 0 9px;font-size:.875rem;color:#674e32;letter-spacing:.18em}
+.pilates-proof-head h2{margin:0 0 12px;font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-size:clamp(1.5rem,4.8vw,1.9rem);font-weight:600;line-height:1.38;letter-spacing:.045em;text-wrap:balance}
+.pilates-proof-head>p:last-child:not(.eyebrow),.pilates-voice-grid article>p:last-child{margin:0;font-size:1rem;line-height:1.78;color:#443d36}
+.pilates-voice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;text-align:left}
+.pilates-voice-grid article{min-width:0;border-radius:14px;border:1px solid #dbccb5;background:#fffcf7;padding:15px 13px}
+.pilates-proof-note{margin:14px 0 0;font-size:.875rem;line-height:1.65;color:#5b5149;text-align:left}
+.pilates-proof-note a{color:#594025;text-decoration:underline;text-underline-offset:3px}
+.pilates-voice-label{margin:0 0 8px;font-size:1rem;font-weight:700;line-height:1.4;color:#65482e}
+@media(max-width:480px){.pilates-voice-grid{grid-template-columns:minmax(0,1fr)}}
+
+.pilates-voice-label{display:flex;align-items:center;gap:.65rem;margin-bottom:.75rem}
+.pilates-voice-avatar{flex:0 0 34px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f2e8da;border:1px solid #cfbda3;color:#705539}
+.pilates-voice-avatar svg{display:block;width:21px;height:21px;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+
+/* December campaign; retain the normal price outside the JST offer window. */
+.pilates-december-price{display:none!important}
+[data-pilates-offer="december"] .pilates-regular-price{display:none!important}
+[data-pilates-offer="december"] .pilates-december-price{display:inline-grid!important;justify-items:center;align-items:baseline;row-gap:3px;line-height:1.2}
+.pilates-december-price .pilates-month{display:inline-block;padding:3px 10px;border-radius:99px;border:1px solid #ad8658;background:#f6ead3;color:#543b21;font-weight:750;font-size:.875rem;line-height:1.2;white-space:nowrap}
+.pilates-december-price strong{display:inline-flex;align-items:baseline;gap:.12em;font-size:clamp(47px,14vw,65px);line-height:.93;color:#563c25}
+.pilates-december-price strong span{font-size:.43em;margin:0}
+.pilates-december-price small{color:#594735;font-size:.8125rem;white-space:nowrap}
+[data-pilates-offer="december"] .intro-amount{align-items:center;gap:clamp(12px,5vw,25px)}
+[data-pilates-offer="december"] .intro-price{background:#f8efdff2;border-block-color:#b99b72;border-radius:8px}
+[data-pilates-offer="december"] .intro-amount .pilates-december-price strong{font-size:clamp(47px,14vw,57px)}
+[data-pilates-offer="december"] .intro-amount .pilates-december-price small{font-size:.8125rem}
+.offer .pilates-december-price{justify-self:center;margin-top:7px}
+.offer .pilates-december-price strong{font-size:42px}
+
+.pilates-december-price strong .pilates-zero{font:inherit;line-height:.93;margin:0}

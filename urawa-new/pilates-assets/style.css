@@ -1,0 +1,125 @@
+@font-face{font-family:Zen;src:url(fonts/ZenMaruGothic-Medium.woff)}@font-face{font-family:Zen;src:url(fonts/ZenMaruGothic-Bold.woff);font-weight:700}@font-face{font-family:DIN;src:url(fonts/D-DIN-Bold.woff2);font-weight:700}
+:root{--ink:#292822;--muted:#5d574c;--ivory:#faf7ee;--paper:#fffdf8;--cream:#f2ecdf;--line:#d6c9b2;--gold:#826844;--beige:#e8dac2;--center:510px;scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:border-box}body{margin:0;background:#eee7d9;color:var(--ink);font:400 16px/1.8 Zen,"Hiragino Kaku Gothic ProN",sans-serif}h1,h2,h3,p,figure{margin:0}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid #682d14;outline-offset:4px}section{scroll-margin-top:18px}.canvas{width:min(100%,var(--center));margin:auto;background:var(--paper);box-shadow:0 0 60px #59442116}.bar{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 23px;background:var(--paper);position:relative;z-index:2}.brand{font:700 24px/1 DIN,sans-serif;letter-spacing:.065em}.brand span{font:700 10px/1 DIN,sans-serif;letter-spacing:.17em;margin-left:4px}.menu summary{list-style:none;display:grid;align-content:center;gap:4px;cursor:pointer;width:44px;height:44px;padding:10px}.menu summary::-webkit-details-marker{display:none}.menu i{display:block;width:100%;height:1px;background:var(--ink)}.menu nav{position:absolute;right:16px;top:52px;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 40px #291a181a;padding:8px 18px;min-width:205px}.menu nav a{display:block;padding:7px 0}
+.hero{text-align:center;background:var(--ivory);position:relative}.hero-img{position:relative;height:clamp(245px,77vw,340px)}.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 50%;display:block}.hero-img::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,var(--ivory),#faf7eeae 27%,#faf7ee00 91%)}.hero-index{position:absolute;left:21px;top:20px;padding:4px 9px;background:#292822bf;color:white;font:700 11px/1.4 DIN,sans-serif;letter-spacing:.14em}.hero-content{position:relative;margin-top:-63px;padding:0 24px 45px}.eyebrow{font:700 11px/1.55 DIN,sans-serif;letter-spacing:.17em;color:var(--gold)}.kicker{font:600 17px/1.3 "Yu Mincho",YuMincho,serif;letter-spacing:.12em;margin:11px 0 7px}.hero h1,.heading h2,.offer-title{font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif JP",serif;line-height:1.36;font-weight:600;letter-spacing:.075em}.hero h1{font-size:clamp(31px,8.7vw,45px)}.hero h1 em{font-style:normal;color:var(--gold)}.lead{margin:15px 0 0;font-size:15px;line-height:1.8}.proof{display:flex;justify-content:center;gap:9px;margin:23px auto 24px}.proof span{color:#624d31;display:grid;align-content:center;text-align:center;width:clamp(76px,23vw,92px);aspect-ratio:1;border:1px solid #bda787;border-radius:50%;font-size:13px;line-height:1.46;background:#fff9}
+.line{display:flex;align-items:center;justify-content:center;gap:13px;width:100%;max-width:330px;margin-inline:auto;min-height:53px;padding:8px 13px;color:#fff;background:linear-gradient(180deg,#14764c,#0b5d39 84%,#084d2e);box-shadow:inset 0 1px 1px #ffffff45,0 4px 0 #073e25,0 6px 10px #103c2630;border-radius:99px;font-weight:700;font-size:16px;text-align:center}.line span{font-family:sans-serif;line-height:1;font-weight:400}.line:hover{filter:brightness(1.12)}.line:active{transform:translateY(2px);box-shadow:0 2px 0 #073e25}.section{padding:63px 25px}.heading{text-align:center;margin:0 auto 25px}.heading .eyebrow{margin-bottom:10px}.heading h2{font-size:clamp(25px,7vw,38px);overflow-wrap:normal}.concerns,.flow,.access{background:#f4eee1}.checks{list-style:none;margin:0 auto;padding:0;max-width:390px}.checks li{padding:13px 0;border-bottom:1px solid var(--line);font-weight:700}.checks li:first-child{border-top:1px solid var(--line)}.checks span{font:700 19px DIN,sans-serif;color:var(--gold);margin-right:11px}.center-text{text-align:center;margin-top:20px;font-size:15px}.editorial{max-width:430px;margin:auto}.editorial img{display:block;width:100%;aspect-ratio:1.53;object-fit:cover}.editorial figcaption{font:700 11px/1.65 DIN,sans-serif;letter-spacing:.12em;margin-top:8px;color:var(--gold)}.body-copy{max-width:410px;margin:22px auto;font-size:16px}.principles article,.steps li{display:flex;gap:15px;padding:17px 0;border-top:1px solid var(--line)}.principles,.steps{max-width:410px;margin:auto}.principles b,.steps span{font-size:25px;color:var(--gold);min-width:34px;line-height:1.3}.principles p,.steps p,.faq details p{margin-top:3px;font-size:15px;color:var(--muted)}h3{font:700 17px/1.45 Zen,sans-serif}.steps{list-style:none;padding:0}.steps li:last-child{border-bottom:1px solid var(--line)}
+.numeral{font-family:DIN,sans-serif;font-weight:700}.ticket{margin:0 auto 22px;padding:14px 20px;max-width:330px;text-align:center;display:grid;background:var(--cream);border:1px solid var(--line);position:relative;color:#523c25}.ticket:before,.ticket:after{content:"";position:absolute;top:calc(50% - 7px);background:var(--paper);width:14px;height:14px;border-radius:50%;border:1px solid var(--line)}.ticket:before{left:-8px;border-left-color:transparent;border-bottom-color:transparent;transform:rotate(45deg)}.ticket:after{right:-8px;border-right-color:transparent;border-top-color:transparent;transform:rotate(45deg)}.ticket strong{font-size:54px;line-height:1.08}.ticket strong span{font:700 20px Zen,sans-serif;margin-left:5px}.ticket small{font-size:13px}.micro{margin-top:15px;text-align:center;font-size:13px;color:var(--muted)}.detail-link{display:block;margin:17px auto 0;text-align:center;font-size:14px;text-decoration:underline;text-underline-offset:.18em}.faq{border-top:1px solid var(--line)}.faq details{max-width:410px;margin:auto;padding:13px 0;border-bottom:1px solid var(--line)}.faq details summary{font-weight:700;cursor:pointer;padding:5px 0}.faq details p{padding-left:18px}.access .editorial img{aspect-ratio:1.75}.access .center-text{font-weight:700}footer{text-align:center;background:#2e2a23;color:var(--ivory);padding:36px 16px 45px}footer p{font:700 10px/1.7 DIN,sans-serif;letter-spacing:.18em;margin-top:11px}
+.rail,.offer{display:none}.mobile-cta{position:sticky;bottom:0;padding:8px 20px max(12px,env(safe-area-inset-bottom));max-width:var(--center);margin:auto;background:#faf7eef5;z-index:3;border-top:1px solid var(--line)}.mobile-cta .line{min-height:46px}
+@media(min-width:1090px){.rail,.offer{display:block;position:fixed;top:50%;transform:translateY(-50%);z-index:1}.rail{right:calc(50% + 292px);width:190px}.rail .brand{font-size:30px;margin-bottom:15px;display:block}.rail .brand span{display:block;margin:4px 0 0}.rail-label{color:var(--gold);font:700 11px/1.7 DIN,sans-serif;letter-spacing:.17em;margin-bottom:22px}.rail>a:not(.brand){display:block;padding:8px 0;border-top:1px solid #cfc1a9;font-size:14px}.rail>a:last-child{border-bottom:1px solid #cfc1a9}.offer{left:calc(50% + 278px);width:245px}.offer-inner{background:var(--paper);border:1px solid var(--line);padding:23px 15px 19px;text-align:center}.offer-title{font-size:19px;margin:10px 0 16px;letter-spacing:.03em}.offer .ticket{margin-bottom:14px}.offer .ticket strong{font-size:42px}.offer .line{font-size:14px;min-height:45px;gap:7px}.offer .micro{font-size:11px}.mobile-cta{display:none}}
+@media(min-width:1300px){.rail{right:calc(50% + 325px);width:210px}.offer{left:calc(50% + 315px);width:260px}}
+@media(max-width:340px){.section{padding-inline:17px}.hero-content{padding-inline:17px}.checks li{font-size:14px}.line{font-size:15px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.line:active{transform:none}}
+
+.hero-content .kicker{color:#725C3F;margin-bottom:8px;font-size:15px;letter-spacing:.14em}
+.hero h1{font-size:35px;line-height:1.33;letter-spacing:.015em;color:#28241f;font-weight:700}
+.title-pre,.title-goal{display:block;white-space:nowrap}
+.title-pre{font-size:.82em;letter-spacing:.14em;margin-bottom:4px}
+.hero-one{font:700 1.19em/.9 DIN,sans-serif;color:#876947;margin-right:.05em;display:inline-block}
+.hero-ornament{display:block;width:166px;height:26px;margin:12px auto 2px}
+.hero .lead{margin-top:9px}
+.proof{gap:9px;margin:21px auto 21px}
+.proof-ring{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;text-align:center;color:#604C35;background:radial-gradient(circle at 45% 22%,#fffdf8,#f9f1e4);border:1px solid #BAA687;border-radius:50%;width:91px;aspect-ratio:1;font-size:12px;line-height:1.37}
+.proof-icon{display:block;width:24px;height:24px;color:#846C4F;flex:none}
+.line{background:linear-gradient(180deg,#57E78B 0%,#20D96D 20%,#06C755 59%,#06BB50 100%);color:#062A16;box-shadow:inset 0 1px 1px #ffffffa6,inset 0 -2px 0 #0C9340,0 4px 0 #087439,0 6px 12px #16482c33;}
+.line:active{box-shadow:inset 0 1px 1px #ffffff8c,0 2px 0 #087439}
+@media(max-width:500px){.hero h1{font-size:30px}.proof-ring{width:86px}}
+@media(max-width:350px){.hero h1{font-size:26px}.proof-ring{width:76px;font-size:11px}.proof-icon{width:21px;height:21px}}
+/* Continuous warm neutrals. Section edges share the exact same color. */
+:root{--ivory:#faf7ee}
+.hero{background:linear-gradient(180deg,#faf7ee 0%,#faf7ee 64%,#f6eee2 100%)}
+.concerns{background:linear-gradient(180deg,#f6eee2 0%,#f4ecdf 48%,#faf6ee 100%)}
+.approach{background:linear-gradient(180deg,#faf6ee 0%,#fcf9f2 59%,#f8f1e7 100%)}
+.flow{background:linear-gradient(180deg,#f8f1e7 0%,#f3ebdf 52%,#f8f1e7 100%)}
+.pricing{background:linear-gradient(180deg,#f8f1e7 0%,#fcf8f0 57%,#faf6ee 100%)}
+.faq{border-top:0;background:linear-gradient(180deg,#faf6ee 0%,#fcf9f3 55%,#faf6ed 100%)}
+.access{background:linear-gradient(180deg,#faf6ed 0%,#f6eee0 75%,#f2e8d8 100%)}
+.canvas footer{background:linear-gradient(180deg,#f2e8d8 0%,#eadcc7 100%);color:#352c23}
+.mobile-cta{background:#eadcc7;border-top-color:#d8c8af}
+/* Bright LINE green at the edge; darker green under the white label. */
+.line{color:#fff;background:linear-gradient(180deg,#38db7b 0%,#06c755 8%,#00a74b 17%,#00883a 30%,#00843b 72%,#007d37 100%);text-shadow:0 1px 1px #00271230;box-shadow:inset 0 1px 1px #ffffff82,inset 0 -2px 0 #00682f,0 3px 0 #005c2a,0 5px 10px #16482c26}
+.line:hover{filter:brightness(1.02)}
+.line:active{box-shadow:inset 0 1px 1px #ffffff70,0 1px 0 #005c2a}
+/* Reference-informed composition: image, separate centered copy and dedicated offer. */
+:root{--center:480px}
+body{background:radial-gradient(ellipse at 15% 18%,#fcf5ea 0%,transparent 55%),radial-gradient(ellipse at 90% 78%,#e9d5cc 0%,transparent 55%),linear-gradient(160deg,#f4e8dc,#f6ede4 57%,#eddfd1);background-attachment:fixed}
+.bar{height:53px;background:#fdf9f2}
+.hero{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#f9f3e8 0%,#fbf7ef 56%,#f6ebe0 100%)}
+.hero::after{content:"";position:absolute;z-index:1;pointer-events:none;inset:10% 0 0;background:url(img/soft-light.svg) center bottom/100% 100% no-repeat}
+.hero-img{height:auto;aspect-ratio:1.24;overflow:hidden}
+.hero-img img{position:absolute;inset:0;object-position:52% 55%}
+.hero-img::after{inset:0;background:linear-gradient(180deg,#fff5e31c 0%,transparent 55%,#fbf7ef28 73%,#fbf7ef 100%)}
+.hero-content{z-index:2;margin-top:-12px;padding:0 20px 31px}
+.hero-content .eyebrow{letter-spacing:.20em;margin-bottom:11px}
+.hero h1{font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-weight:600;line-height:1.36}
+.title-pre{font-size:.79em;margin-bottom:4px}
+.title-goal{color:#63482f}
+.hero-one{color:#7a5737}
+.hero-content .kicker{margin:10px 0 0;font-size:15px;color:#40352a}
+.hero-ornament{height:20px;margin:10px auto 0}
+.hero .lead{font-size:14px;line-height:1.9;margin-top:6px}
+.proof{margin:22px auto 0;gap:clamp(9px,3vw,16px)}
+.proof-ring{border-color:#b59a77;background:radial-gradient(circle at 47% 30%,#fffcf5d9,#fdf5e8c4);outline:1px solid #d6bfa17a;outline-offset:2px}
+.hero-offer{padding:24px 25px 34px;text-align:center;background:linear-gradient(180deg,#f6ebe0,#f5eadc 63%,#f6eee2)}
+.intro-price{margin:0 auto 17px;max-width:330px;padding:12px 10px 13px;border-block:1px solid #aa865841;color:#594125}
+.intro-label{font:600 15px/1.4 "Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;letter-spacing:.13em}
+.intro-amount{display:flex;align-items:baseline;justify-content:center;gap:10px;margin-top:6px;line-height:1}
+.intro-time{font-size:14px;color:#5d4a33}.intro-time b{font-size:20px}
+.intro-amount strong{font-size:37px;white-space:nowrap}.intro-amount strong span{font:700 17px Zen,sans-serif;margin-left:3px}.intro-amount small{font-size:11px}
+.line{gap:12px}.line .line-mark{display:block;width:8px;height:10px;flex:0 0 8px;overflow:visible;transform:translateY(.25px)}
+.offer .line{gap:10px}
+
+@media(max-width:350px){.hero h1{font-size:23px}}
+
+/* Lower page: the reference's editorial hierarchy, with the TRINITY palette. */
+.section{padding:clamp(51px,13vw,66px) clamp(20px,6vw,30px)}
+.section .heading{margin-bottom:31px}
+.section .section-label{font-family:"Iowan Old Style",Georgia,serif;font-weight:400;font-size:17px;line-height:1.25;letter-spacing:.13em;color:#7f603f;margin-bottom:8px}
+.section .heading h2{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-size:clamp(23px,6vw,29px);line-height:1.56;letter-spacing:.048em;font-weight:600}
+.section .heading::after{content:"";display:block;width:35px;height:1px;background:#ad8f69;margin:14px auto 0}
+.checks{display:grid;gap:9px}
+.checks li,.checks li:first-child{border:1px solid #e6d9c7;border-inline-start:2px solid #b3936c;border-radius:9px;padding:12px;background:#fffcf7;font-size:14px;line-height:1.6;display:grid;grid-template-columns:22px minmax(0,1fr);gap:9px;align-items:baseline}
+.checks span{font-size:16px;margin:0}
+.center-text{line-height:1.85}
+.editorial img{border-radius:12px}
+.editorial figcaption{text-align:center}
+.approach .editorial img{aspect-ratio:1.52;object-position:center 47%}
+.approach .principles{display:grid;gap:11px}
+.approach .principles article{display:block;padding:19px 17px 17px;background:#fffcf7;border:1px solid #e9ddcd;border-radius:12px;text-align:center}
+.principles article>b{display:block;color:#876747;font-size:29px;margin-bottom:2px}
+.principles h3{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+.principles p{margin-top:8px;text-align:start}
+.reason-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin:10px auto 0}
+.steps{position:relative;padding:0}
+.steps::before{content:"";position:absolute;top:20px;bottom:27px;left:19px;width:1px;background:linear-gradient(#bf9d73,#dac6ad)}
+.steps li,.steps li:last-child{position:relative;align-items:start;gap:14px;padding:0 0 22px;border:0}
+.steps li:last-child{padding-bottom:0}
+.steps li>span{width:39px;height:39px;min-width:39px;display:grid;place-items:center;border-radius:50%;background:#ae8c63;color:#231a12;font-size:19px}
+.steps li>div{padding:11px 13px;background:#fffcf8;border:1px solid #e8ddcd;border-radius:10px;width:100%;min-width:0}
+.steps h3{font-size:16px}
+.pricing .price-card{margin-bottom:19px;max-width:370px;padding:23px 19px 25px;gap:9px;border:1px solid #b49469;border-radius:13px;background:radial-gradient(ellipse at bottom left,#ecddc5 0%,transparent 56%),linear-gradient(#fffdf8,#f7eee1);box-shadow:inset 0 0 0 5px #ffffff74,0 7px 20px #7c583613}
+.pricing .price-card::before,.pricing .price-card::after{display:none}
+.price-card-kicker{font:700 11px/1.4 DIN,sans-serif;letter-spacing:.19em;color:#795a37}
+.price-value{display:flex;justify-content:center;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price-value strong{white-space:nowrap;color:#5f3f24}
+.price-value small{font-size:12px}
+.faq details{border-bottom:1px solid #d7c7b4;padding:0}
+.faq details:first-of-type{border-top:1px solid #d7c7b4}
+.faq details summary{display:grid;grid-template-columns:23px minmax(0,1fr) 12px;gap:10px;align-items:center;padding:13px 5px;min-height:49px;list-style:none;font-size:15px;line-height:1.5}
+.faq summary::-webkit-details-marker{display:none}
+.faq .faq-mark{font:400 18px/1 Georgia,serif;color:#805a3b}
+.faq-chevron{width:7px;height:7px;border-right:1px solid #795d40;border-bottom:1px solid #795d40;transform:rotate(45deg);justify-self:center}
+.faq details[open] .faq-chevron{transform:rotate(225deg)}
+.faq details p{margin:0;padding:0 15px 14px 38px}
+.shop-data{margin:0 auto 20px;max-width:410px;font-size:15px}
+.shop-data>div{display:grid;grid-template-columns:minmax(72px,25%) 1fr;gap:12px;align-items:baseline;border-bottom:1px solid #d8c8b5;padding:9px 4px}
+.shop-data dt{color:#775c40;font-weight:700}
+.shop-data dd{margin:0}
+.access{background:linear-gradient(180deg,#faf6ed 0%,#f8eee3 73%,#f4e8db 100%)}
+.closing{isolation:isolate;position:relative;text-align:center;background:linear-gradient(#f4e8db,#fbf3e8 50%,#f2e8d8);overflow:hidden}
+.closing:before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/soft-light.svg) center center/cover no-repeat;opacity:.72;pointer-events:none}
+.closing .heading{margin-bottom:16px}
+.closing-text{max-width:310px;margin:0 auto 22px;font-size:15px;line-height:1.85}
+
+.steps .phrase{display:inline-block}
+
+.line,.line .line-label{color:#fff;text-shadow:0 1px 1px rgba(0,39,18,.10)}.line .line-label{font-family:inherit;font-weight:700;line-height:1.35}

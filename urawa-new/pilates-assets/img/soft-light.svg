@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" fill="none" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="o" x1="0" y1="500" x2="428" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#C29369" stop-opacity=".34"/><stop offset=".55" stop-color="#EFE0C8" stop-opacity=".24"/><stop offset="1" stop-color="#FFFDF9" stop-opacity="0"/></linearGradient>
+  <linearGradient id="r" x1="555" y1="465" x2="160" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#D6AFA2" stop-opacity=".32"/><stop offset=".6" stop-color="#F3D7C4" stop-opacity=".20"/><stop offset="1" stop-color="#FFF7E9" stop-opacity="0"/></linearGradient>
+  <linearGradient id="g" x1="20" y1="440" x2="580" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#AE7B48" stop-opacity=".46"/><stop offset=".38" stop-color="#D6BA90" stop-opacity=".20"/><stop offset=".67" stop-color="#B38856" stop-opacity=".05"/><stop offset="1" stop-color="#AE7B48" stop-opacity=".35"/></linearGradient>
+ </defs>
+ <path d="M-105 530C59 458 34 254 217 128C325 53 474 76 611 0C540 149 387 100 249 167C127 226 105 425-105 594Z" fill="url(#o)"/>
+ <path d="M649 261C568 256 542 308 491 382C421 486 223 524-69 542C269 584 505 554 586 417C615 369 635 337 664 331Z" fill="url(#r)"/>
+ <path d="M-40 554C99 461 113 278 262 184M-40 569C101 478 128 301 265 206M-37 566C183 569 422 524 500 444C549 394 575 348 632 339M-25 579C197 579 417 552 513 459C566 407 588 359 630 353" stroke="url(#g)" stroke-width="1"/>
+</svg>

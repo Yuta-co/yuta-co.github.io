@@ -1,0 +1,74 @@
+/* Soccer: blue-white pitch markings and a slim light lane.
+   Decorative only; no overlays on media controls or pricing cards. */
+body.soccer-speed .hero > .pitch-velocity{
+  position:absolute;z-index:1;inset:auto 0 0 auto;width:min(68%,66rem);height:80%;
+  background:url("img/pitch-speed.svg") right bottom/100% auto no-repeat;
+  opacity:.59;pointer-events:none;mask-image:linear-gradient(90deg,transparent 0%,#000 42%)
+}
+body.soccer-speed .hero > .hero-inner{position:relative;z-index:2}
+/* Section-specific treatments: the pitch illustration is reserved for the hero. */
+body.soccer-speed.flow-a #match{
+  background:linear-gradient(180deg,#f9f7f1,#eee9df);
+}
+body.soccer-speed.flow-a .match-intro{
+  display:grid;gap:.35rem 2.1rem;align-items:end;
+  padding-block-end:clamp(14px,2.4vw,27px);border-bottom:1px solid #c6bda9;
+}
+body.soccer-speed.flow-a .match-intro .kicker{grid-column:1/-1}
+body.soccer-speed.flow-a .match-intro .section-copy{margin:0;max-width:36em}
+body.soccer-speed.flow-a .match-visuals li{border-color:#d7d0c1;border-radius:9px}
+body.soccer-speed.flow-a .training{
+  background:linear-gradient(155deg,#1a2a3c 0%,#111e2b 49%,#101b28 100%);
+}
+body.soccer-speed.flow-a .training .kicker{
+  display:flex;align-items:center;gap:.75rem;
+}
+body.soccer-speed.flow-a .training .kicker::before{
+  content:"";width:1.8rem;height:1px;background:#dbbf8b;
+}
+body.soccer-speed.flow-a .photo-play{border-top:1px solid #ffffff25}
+body.soccer-speed.flow-a .photo-play-top{
+  padding-bottom:clamp(.6rem,2vw,1.2rem);border-bottom:1px solid #ffffff35;
+}
+body.soccer-speed.flow-a .facility{
+  background:linear-gradient(180deg,#f8f5ed 0%,#eee7d7 100%);
+}
+body.soccer-speed.flow-a .facility .kicker{
+  display:flex;align-items:center;justify-content:center;gap:.8rem;
+}
+body.soccer-speed.flow-a .facility .kicker::before,
+body.soccer-speed.flow-a .facility .kicker::after{
+  content:"";width:clamp(14px,3.5vw,44px);height:1px;background:#97815b;
+}
+body.soccer-speed.flow-a .finish{
+  background:radial-gradient(ellipse at 25% 100%,#283a4f 0%,transparent 63%),#121d2b;
+  box-shadow:inset 0 1px #dec9a25c;
+}
+@media(min-width:761px){
+  body.soccer-speed.flow-a .match-intro{
+    grid-template-columns:minmax(0,1fr) minmax(260px,.82fr);
+  }
+}
+@media(max-width:760px){
+  body.soccer-speed .hero > .pitch-velocity{
+    width:93%;height:55%;opacity:.34;background-position:right bottom;mask-image:linear-gradient(90deg,transparent 0%,#000 72%)
+  }
+}
+
+/* Keep the text side dark while letting the photo come through on the right. */
+body.soccer-speed.flow-a .hero::after{
+  background:linear-gradient(90deg,#0d1927fa 0%,#0d1927e8 25%,#0d19279e 49%,#0d19272e 71%,transparent 90%),
+             linear-gradient(0deg,#0d19278c 0%,transparent 48%);
+}
+@media(max-width:640px){
+  body.soccer-speed.flow-a .hero::after{
+    background:linear-gradient(90deg,#0d1927e8 0%,#0d1927ba 33%,#0d192758 64%,transparent 100%),
+               linear-gradient(0deg,#0d1927c4 0%,transparent 79%);
+  }
+}
+body.soccer-speed.flow-a .hero-image{
+  mask-image:linear-gradient(90deg,transparent 0%,#000 29%);
+}
+@media(max-width:640px){
+  body.soccer-speed.flow-a .hero-image{mask-image:linear-gradient(90deg,transparent 0%,#000 23%)}
+}

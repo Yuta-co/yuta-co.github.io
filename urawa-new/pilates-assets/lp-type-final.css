@@ -1,0 +1,30 @@
+/* Responsive type: keep semantic units and the offer together. */
+[data-lp-headline]{text-wrap:balance;line-break:strict;word-break:normal}
+.lp-phrase{display:inline-block;max-inline-size:100%;white-space:nowrap}
+:is(.section-copy,.body-copy,.lead,.method-grid p,.timeline p,.principles p){line-break:strict;text-wrap:pretty;overflow-wrap:break-word}
+.manifesto h2 .lp-phrase:not(.diet-accent){color:inherit}
+body .fee .fee-banner,body.flow-a .fee-a-top{
+  display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:.4rem .55rem;align-items:center;
+}
+body .fee .fee-banner .campaign-name{white-space:normal;text-wrap:balance;font-size:.875rem}
+body .fee .fee-body,body.flow-a .fee-a-core{column-gap:clamp(.55rem,2.2vw,.85rem)}
+body .fee .amount b,body.flow-a .fee-a-zero strong,body.editorial .b-price strong,
+.pilates-december-price strong,.diet-trial-highlight .diet-offer-price{
+  display:inline-flex;align-items:baseline;column-gap:clamp(5px,.8vw,9px);white-space:nowrap;
+}
+body .fee .amount b span,body.flow-a .fee-a-zero strong span,body.editorial .b-price strong span,
+.pilates-december-price strong span,.diet-trial-highlight .diet-offer-price span{flex:none}
+body.editorial .b-offer .b-offer-layout{column-gap:clamp(.65rem,2.6vw,1.3rem);row-gap:.6rem}
+body.editorial .b-offer .b-price{padding-inline-start:clamp(.55rem,2.6vw,1.25rem)}
+body .fee-label strong,body.flow-a .fee-a-info strong,.diet-trial-label{line-height:1.35}
+body .fee-label s,body.flow-a .fee-a-info s,.diet-offer-normal,.pilates-december-price small{white-space:nowrap}
+#trial .trial-head:has(.diet-trial-promo:not([hidden])){gap:clamp(12px,2.3vw,19px)}
+#trial:has(.diet-trial-promo:not([hidden])) .trial-links{margin-top:clamp(12px,2.6vw,20px)}
+#price .heading:has(+.price-card){margin-bottom:16px}
+#price .price-card{margin-bottom:14px}
+@media(max-width:359px){
+ body .fee .fee-banner,body.flow-a .fee-a-top{padding-inline:.55rem}
+ body .fee .fee-banner .campaign-name{font-size:.875rem}
+ body .fee .fee-body,body.flow-a .fee-a-core{padding-inline:.65rem}
+ body.editorial .b-offer .b-offer-layout{column-gap:.6rem}
+}
