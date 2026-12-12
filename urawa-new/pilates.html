@@ -38,4 +38,27 @@
 <section class="section closing" aria-labelledby="closing-title"><div class="heading"><p class="eyebrow section-label">Message</p><h2 id="closing-title" data-lp-headline>いつもの動きから、<br><span class="lp-phrase">身体を見直す</span><wbr><span class="lp-phrase">きっかけに。</span></h2></div><p class="closing-text">座る、立つ、歩く。日常で気になる動きから、一緒に見直します。</p><a class="line" href="https://lin.ee/q4YhiHV"><span class="line-label" style="color:#fff;text-shadow:0 1px 1px rgba(0,39,18,.10)">LINEで初回体験を相談</span><svg class="line-mark" aria-hidden="true" focusable="false" width="8" height="10" viewBox="0 0 8 10"><path d="M0 .3812 8 5 0 9.6188Z" fill="#fff"/></svg></a><p class="micro">公式LINEに「初回体験」と送ってください。</p></section>
 <footer><span class="brand">TRINITY <span>URAWA</span></span><p>PERSONAL TRAINING &amp; PILATES</p></footer></main>
 <div class="mobile-cta"><a class="line" href="https://lin.ee/q4YhiHV"><span class="line-label" style="color:#fff;text-shadow:0 1px 1px rgba(0,39,18,.10)">LINEで初回体験を相談</span><svg class="line-mark" aria-hidden="true" focusable="false" width="8" height="10" viewBox="0 0 8 10"><path d="M0 .3812 8 5 0 9.6188Z" fill="#fff"/></svg></a></div>
-<script>(()=>{const card=document.querySelector("#price .price-card");if(!card||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=.35)){card.classList.add("is-scroll-revealed");observer.disconnect()}},{threshold:.35});observer.observe(card)})();</script></body></html>
+<script>(()=>{const card=document.querySelector("#price .price-card");if(!card||!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=.35)){card.classList.add("is-scroll-revealed");observer.disconnect()}},{threshold:.35});observer.observe(card)})();</script><script id="pilates-line-metrics">
+// Production only. Reports a visit and a button click; never a friend add or registration.
+(() => {
+  if (location.protocol !== 'https:' || location.hostname !== 'lp.trinity-gym.com') return;
+  const match = location.pathname === '/urawa-new/pilates.html';
+  if (!match || window.fbq) return;
+  const fbq = window.fbq = function(){fbq.callMethod ? fbq.callMethod.apply(fbq, arguments) : fbq.queue.push(arguments);};
+  window._fbq = window._fbq || fbq;
+  fbq.push = fbq; fbq.loaded = true; fbq.version = '2.0'; fbq.queue = [];
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://connect.facebook.net/en_US/fbevents.js';
+  document.head.append(script);
+  const properties = {lp_variant: 'pilates'};
+  fbq('init', '1374113277513322');
+  fbq('track', 'PageView');
+  let sent = false;
+  document.addEventListener('click', (event) => {
+    if (sent || !event.target.closest?.('a[href="https://lin.ee/q4YhiHV"]')) return;
+    sent = true;
+    fbq('trackCustom', 'LineCtaClick', properties);
+  }, true);
+})();
+</script></body></html>
