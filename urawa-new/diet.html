@@ -329,6 +329,14 @@ body #trial .diet-trial-highlight .diet-offer-price :is(b,span){background:linea
 @media(max-width:355px){.hero.hero-women .diet-hero-ticket .diet-trial-promo:not([hidden]){gap:8px;padding-inline:9px}.hero.hero-women .diet-hero-ticket .diet-trial-highlight{padding-inline-start:7px}.hero.hero-women .diet-hero-ticket .diet-offer-normal{font-size:12px}}
 
 @media(max-width:760px){body{padding-bottom:0}footer{padding-bottom:calc(26px + 76px + env(safe-area-inset-bottom))}}
+</style><style id="diet-responsive-prices-v1">
+/* The offer panel takes the same available width as the CTA rather than sizing to its text. */
+.hero.hero-women .diet-hero-ticket .diet-trial-promo:not([hidden]),#trial .diet-trial-promo:not([hidden]){box-sizing:border-box;width:min(100%,390px);max-width:100%;grid-template-columns:minmax(0,1fr) minmax(64px,.6fr);justify-content:stretch;justify-items:stretch;container-type:inline-size}
+.hero.hero-women .diet-hero-ticket .diet-trial-context,#trial .diet-trial-context{min-width:0}
+.hero.hero-women .diet-hero-ticket :is(.diet-offer-deadline,.diet-trial-label,.diet-offer-normal),#trial .diet-trial-promo :is(.diet-offer-deadline,.diet-trial-label,.diet-offer-normal){box-sizing:border-box;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+.hero.hero-women .diet-hero-ticket .diet-trial-highlight,#trial .diet-trial-promo .diet-trial-highlight{min-width:0;justify-items:center}
+@supports(font-size:1cqi){.hero.hero-women .diet-hero-ticket .diet-offer-price b,#trial .diet-trial-highlight .diet-offer-price b{font-size:clamp(42px,22cqi,82px)}.hero.hero-women .diet-hero-ticket .diet-trial-label,#trial .diet-trial-promo .diet-trial-label{font-size:clamp(16px,6.2cqi,22px)}}
+@container (max-width:210px){.hero.hero-women .diet-hero-ticket .diet-trial-now,#trial .diet-trial-promo .diet-trial-now{padding-inline:5px;font-size:12px}.hero.hero-women .diet-hero-ticket .diet-offer-price,#trial .diet-trial-highlight .diet-offer-price{font-size:16px}}
 </style></head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
